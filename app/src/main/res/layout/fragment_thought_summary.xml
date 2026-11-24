@@ -51,16 +51,19 @@
                     android:textColor="@color/text_primary"
                     android:textSize="16sp"
                     android:textStyle="bold" />
+                <!-- Abre o calendário do primeiro dia. -->
                 <com.google.android.material.button.MaterialButton
                     android:id="@+id/buttonDateFrom"
                     style="@style/Widget.Material3.Button.OutlinedButton"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content" />
+                <!-- Abre o calendário do último dia. -->
                 <com.google.android.material.button.MaterialButton
                     android:id="@+id/buttonDateTo"
                     style="@style/Widget.Material3.Button.OutlinedButton"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content" />
+                <!-- Volta o resumo para os últimos 30 dias. -->
                 <com.google.android.material.button.MaterialButton
                     android:id="@+id/buttonLast30Days"
                     style="@style/Widget.Material3.Button.OutlinedButton"
@@ -69,6 +72,39 @@
                     android:text="@string/summary_last_30_days" />
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
+        <!-- Gera o PDF dos registros. -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/buttonExportPdf"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:minHeight="56dp"
+            android:paddingTop="12dp"
+            android:paddingBottom="12dp"
+            android:text="@string/pdf_generate"
+            android:textColor="@color/surface_primary"
+            android:accessibilityLiveRegion="polite"
+            app:backgroundTint="@color/pdf_export_red"
+            app:cornerRadius="16dp"
+            app:icon="@drawable/ic_pdf_export"
+            app:iconGravity="textStart"
+            app:iconTint="@color/surface_primary" />
+        <!-- Barra que aparece enquanto o PDF está sendo feito. -->
+        <com.google.android.material.progressindicator.LinearProgressIndicator
+            android:id="@+id/progressPdf"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:indeterminate="true"
+            android:visibility="gone"
+            app:indicatorColor="@color/pdf_export_red" />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="@string/pdf_export_hint"
+            android:textColor="@color/text_muted"
+            android:textSize="13sp" />
         <com.google.android.material.card.MaterialCardView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -90,6 +126,7 @@
                     android:text="@string/summary_total"
                     android:textColor="@color/text_muted"
                     android:textSize="16sp" />
+                <!-- Total de registros no período. -->
                 <TextView
                     android:id="@+id/textTotal"
                     android:layout_width="match_parent"
@@ -98,6 +135,7 @@
                     android:textColor="@color/text_primary"
                     android:textSize="32sp"
                     android:textStyle="bold" />
+                <!-- Datas de início e fim escritas por extenso. -->
                 <TextView
                     android:id="@+id/textPeriod"
                     android:layout_width="match_parent"
@@ -105,6 +143,7 @@
                     android:layout_marginTop="6dp"
                     android:textColor="@color/text_muted"
                     android:textSize="13sp" />
+                <!-- Título que vira "empatadas" quando há mais de uma emoção no topo. -->
                 <TextView
                     android:id="@+id/textFrequentTitle"
                     android:layout_width="match_parent"
@@ -114,6 +153,7 @@
                     android:textColor="@color/text_primary"
                     android:textSize="16sp"
                     android:textStyle="bold" />
+                <!-- Nome da emoção mais comum, ou das empatadas. -->
                 <TextView
                     android:id="@+id/textFrequentEmotion"
                     android:layout_width="match_parent"
@@ -122,6 +162,7 @@
                     android:textColor="@color/text_primary"
                     android:textSize="22sp"
                     android:textStyle="bold" />
+                <!-- Quantas vezes a emoção mais comum apareceu. -->
                 <TextView
                     android:id="@+id/textEmotionCount"
                     android:layout_width="match_parent"
@@ -131,6 +172,7 @@
                     android:textSize="14sp" />
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
+        <!-- Aviso quando o período não tem registros. -->
         <TextView
             android:id="@+id/textEmpty"
             android:layout_width="match_parent"
@@ -168,6 +210,7 @@
                     android:text="@string/summary_week_hint"
                     android:textColor="@color/text_muted"
                     android:textSize="13sp" />
+                <!-- Lista das semanas, preenchida pelo código. -->
                 <LinearLayout
                     android:id="@+id/layoutWeeks"
                     android:layout_width="match_parent"
@@ -175,11 +218,5 @@
                     android:orientation="vertical" />
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
-        <com.google.android.material.button.MaterialButton
-            android:id="@+id/buttonViewRecords"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="14dp"
-            android:text="@string/summary_view_records" />
     </LinearLayout>
 </androidx.core.widget.NestedScrollView>

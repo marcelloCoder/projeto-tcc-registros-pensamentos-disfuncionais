@@ -61,6 +61,7 @@
                     android:text="@string/name_label"
                     android:textColor="@color/text_muted" />
 
+                <!-- Nome da conta logada. -->
                 <TextView
                     android:id="@+id/textNameValue"
                     android:layout_width="match_parent"
@@ -77,6 +78,7 @@
                     android:text="@string/email_label"
                     android:textColor="@color/text_muted" />
 
+                <!-- E-mail da conta logada. -->
                 <TextView
                     android:id="@+id/textEmailValue"
                     android:layout_width="match_parent"
@@ -93,6 +95,7 @@
                     android:text="@string/member_since_label"
                     android:textColor="@color/text_muted" />
 
+                <!-- Dia em que a conta foi criada. -->
                 <TextView
                     android:id="@+id/textMemberSinceValue"
                     android:layout_width="match_parent"
@@ -127,6 +130,7 @@
                     android:textColor="@color/text_primary"
                     android:textStyle="bold" />
 
+                <!-- Vai para o diário. -->
                 <com.google.android.material.button.MaterialButton
                     android:id="@+id/buttonOpenJournal"
                     style="@style/Widget.Material3.Button.OutlinedButton"
@@ -135,6 +139,7 @@
                     android:layout_marginTop="14dp"
                     android:text="@string/open_journal" />
 
+                <!-- Abre um registro novo. -->
                 <com.google.android.material.button.MaterialButton
                     android:id="@+id/buttonOpenCapture"
                     android:layout_width="match_parent"
@@ -142,6 +147,7 @@
                     android:layout_marginTop="10dp"
                     android:text="@string/open_capture" />
 
+                <!-- Abre os ajustes de aviso do celular. -->
                 <com.google.android.material.button.MaterialButton
                     android:id="@+id/buttonNotificationSettings"
                     style="@style/Widget.Material3.Button.OutlinedButton"
@@ -150,6 +156,7 @@
                     android:layout_marginTop="10dp"
                     android:text="@string/notification_settings" />
 
+                <!-- Sai da conta. -->
                 <com.google.android.material.button.MaterialButton
                     android:id="@+id/buttonLogout"
                     style="@style/Widget.Material3.Button.TextButton"

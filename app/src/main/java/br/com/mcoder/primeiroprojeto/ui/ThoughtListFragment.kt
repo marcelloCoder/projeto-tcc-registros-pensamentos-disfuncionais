@@ -38,27 +38,60 @@ import kotlinx.coroutines.isActive
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withTimeout
 
+/** Diário: lista, busca, filtro, frase motivacional e ações de cada registro. */
 class ThoughtListFragment : Fragment() {
+    /** Ações que a tela principal executa a partir do diário. */
     interface Callbacks {
+        /** Pedido para abrir um registro novo. */
         fun onCreateThoughtRequested()
+
+        /** Pedido para editar o registro com este id. */
         fun onEditThoughtRequested(recordId: String)
     }
 
+    /** Ligação com o layout da lista. Fica vazia quando a tela é destruída. */
     private var _binding: FragmentThoughtListBinding? = null
+
+    /** Atalho para o layout da lista. */
     private val binding get() = _binding!!
+
+    /** Ligação com o cabeçalho: saudação, busca e filtros. */
     private var _headerBinding: HeaderThoughtListBinding? = null
+
+    /** Atalho para o cabeçalho. */
     private val header get() = _headerBinding!!
+
+    /** Ligação com o rodapé: ver mais e estado vazio. */
     private var _footerBinding: FooterThoughtListBinding? = null
+
+    /** Atalho para o rodapé. */
     private val footer get() = _footerBinding!!
+
+    /** Controla quantos cards aparecem de cada vez. */
     private var pagination = ThoughtListPagination()
+
+    /** Desenha os cards. */
     private lateinit var adapter: ThoughtListAdapter
+
+    /** Todos os registros da conta, antes do filtro. */
     private var allThoughts: List<ThoughtRecord> = emptyList()
+
+    /** Texto que está na busca. */
     private var currentSearchTerm: String = ""
+
+    /** Emoção escolhida no filtro. */
     private var currentEmotion: String = ThoughtQuery.ALL_EMOTIONS
+
+    /** Primeiro dia de um período vindo de fora. Vazio mostra tudo. */
     private var dateFrom: LocalDate? = null
+
+    /** Último dia de um período vindo de fora. Vazio mostra tudo. */
     private var dateTo: LocalDate? = null
+
+    /** Fila de frases que troca cerca de uma vez por minuto. */
     private val motivationPhrases = MotivationPhrases()
 
+    /** Infla o layout da lista. */
     override fun onCreateView(
         inflater: LayoutInflater,
         container: ViewGroup?,
@@ -68,8 +101,10 @@ class ThoughtListFragment : Fragment() {
         return binding.root
     }
 
+    /** Restaura filtros, monta cabeçalho e rodapé e liga busca, emoção e frases. */
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
+        // Estado salvo da tela, ou os argumentos usados para abrir um período.
         val periodState = savedInstanceState ?: arguments
         dateFrom = periodState?.getString(STATE_FROM)?.let(LocalDate::parse)
         dateTo = periodState?.getString(STATE_TO)?.let(LocalDate::parse)
@@ -84,7 +119,9 @@ class ThoughtListFragment : Fragment() {
         footer.emptyContainer.addView(binding.layoutEmpty)
         binding.listThoughts.addFooterView(footer.root, null, false)
         footer.buttonShowMore.setOnClickListener {
+            // Primeira linha visível, para a lista não pular depois de carregar mais.
             val position = binding.listThoughts.firstVisiblePosition
+            // Distância dessa linha até o topo.
             val offset = binding.listThoughts.getChildAt(0)?.top ?: 0
             pagination.showMore()
             applyFilters()
@@ -94,6 +131,7 @@ class ThoughtListFragment : Fragment() {
         adapter = ThoughtListAdapter(requireContext(), ::showItemMenu)
         binding.listThoughts.adapter = adapter
         binding.listThoughts.setOnItemClickListener { parent, _, position, _ ->
+            // Registro tocado. Cabeçalho e rodapé não são registros.
             val record = parent.getItemAtPosition(position) as? ThoughtRecord
             record?.let(::showRecordDetail)
         }
@@ -134,6 +172,7 @@ class ThoughtListFragment : Fragment() {
         startMotivationUpdates()
     }
 
+    /** Mostra a frase atual e troca enquanto o diário estiver visível. */
     private fun startMotivationUpdates() {
         motivationPhrases.current?.let {
             header.textMotivation.text = it
@@ -164,19 +203,22 @@ class ThoughtListFragment : Fragment() {
         }
     }
 
+    /** Avisa a falha da frase sem gravar texto da resposta nem dados da conta. */
     private fun showMotivationFailure(error: Exception) {
-        // Avoid logging response content, account details or credentials.
+        // Não registra o conteúdo da resposta, dados da conta ou senhas.
         Log.w(TAG, "Motivation request failed: ${error.javaClass.simpleName}")
         header.imageMotivationAi.contentDescription = getString(R.string.motivation_unavailable)
         Snackbar.make(binding.root, R.string.motivation_unavailable, Snackbar.LENGTH_LONG).show()
         motivationPhrases.retryLater(SystemClock.elapsedRealtime())
     }
 
+    /** Recarrega os registros sempre que o diário volta a aparecer. */
     override fun onResume() {
         super.onResume()
         reloadThoughts()
     }
 
+    /** Guarda busca, emoção, período e quantos cards estavam visíveis. */
     override fun onSaveInstanceState(outState: Bundle) {
         super.onSaveInstanceState(outState)
         outState.putString(STATE_FROM, dateFrom?.toString())
@@ -186,6 +228,7 @@ class ThoughtListFragment : Fragment() {
         outState.putInt(STATE_VISIBLE_LIMIT, pagination.visibleLimit)
     }
 
+    /** Solta os layouts para não vazar memória. */
     override fun onDestroyView() {
         super.onDestroyView()
         _headerBinding = null
@@ -193,10 +236,13 @@ class ThoughtListFragment : Fragment() {
         _binding = null
     }
 
+    /** Lê os registros da conta e atualiza saudação, total e data do último. */
     private fun reloadThoughts() {
+        // Conta logada. Sem conta, a lista não muda.
         val user = AppGraph.authRepository.getCurrentUser() ?: return
         allThoughts = AppGraph.thoughtRepository.getThoughtsForCurrentUser()
 
+        // Primeira palavra do nome, para a saudação.
         val firstName = user.name.substringBefore(" ").ifBlank { user.name }
         header.textGreeting.text = getString(R.string.greeting_with_name, firstName)
         header.textThoughtCount.text = allThoughts.size.toString()
@@ -208,8 +254,11 @@ class ThoughtListFragment : Fragment() {
         applyFilters()
     }
 
+    /** Preenche o seletor de emoções com as que existem nos registros. */
     private fun updateEmotionOptions() {
+        // Opções do filtro, começando por "Todas as emoções".
         val emotionOptions = ThoughtFilterEngine.emotionOptions(allThoughts)
+        // Adaptador simples do seletor.
         val spinnerAdapter = ArrayAdapter(
             requireContext(),
             android.R.layout.simple_spinner_item,
@@ -219,6 +268,7 @@ class ThoughtListFragment : Fragment() {
         }
         header.spinnerEmotion.adapter = spinnerAdapter
 
+        // Posição da emoção atual, ou a primeira se ela sumiu.
         val selection = emotionOptions.indexOf(currentEmotion).takeIf { it >= 0 } ?: 0
         if (header.spinnerEmotion.selectedItemPosition != selection) {
             header.spinnerEmotion.setSelection(selection, false)
@@ -226,14 +276,18 @@ class ThoughtListFragment : Fragment() {
         currentEmotion = emotionOptions[selection]
     }
 
+    /** Aplica busca, emoção e período e atualiza cards, vazio e "ver mais". */
     private fun applyFilters() {
+        // Filtro montado com o que está na tela.
         val query = ThoughtQuery(
                 searchTerm = currentSearchTerm,
                 emotion = currentEmotion,
                 dateFrom = dateFrom,
                 dateTo = dateTo
         )
+        // Registros que passaram no filtro.
         val filteredThoughts = ThoughtFilterEngine.apply(allThoughts, query)
+        // Pedaço visível desta leva.
         val page = pagination.page(filteredThoughts, query)
         binding.layoutEmpty.isVisible = filteredThoughts.isEmpty()
         footer.emptyContainer.isVisible = filteredThoughts.isEmpty()
@@ -248,10 +302,12 @@ class ThoughtListFragment : Fragment() {
             footer.textRemaining.setText(R.string.entries_all_shown)
         }
         adapter.submitList(page.records)
+        // Verdadeiro quando a lista foi aberta com um período fechado.
         val hasPeriod = dateFrom != null && dateTo != null
         header.textPeriodFilter.isVisible = hasPeriod
         header.buttonClearPeriod.isVisible = hasPeriod
         if (hasPeriod) {
+            // Formato dia/mês/ano em português.
             val formatter = DateTimeFormatter.ofPattern("dd/MM/yyyy", Locale.forLanguageTag("pt-BR"))
             header.textPeriodFilter.text = getString(
                 R.string.period_active, dateFrom?.format(formatter), dateTo?.format(formatter)
@@ -268,6 +324,7 @@ class ThoughtListFragment : Fragment() {
         )
     }
 
+    /** Abre o menu ver, editar ou excluir ancorado no card. */
     private fun showItemMenu(anchor: View, record: ThoughtRecord) {
         PopupMenu(requireContext(), anchor).apply {
             menuInflater.inflate(R.menu.menu_thought_actions, menu)
@@ -295,7 +352,9 @@ class ThoughtListFragment : Fragment() {
         }
     }
 
+    /** Mostra todos os campos do registro em uma janela. */
     private fun showRecordDetail(record: ThoughtRecord) {
+        // Texto completo do registro, já formatado.
         val detailMessage = getString(
             R.string.record_detail_template,
             DateTimeFormatterUtil.formatFullDateTime(record.dateTimeMillis),
@@ -322,11 +381,13 @@ class ThoughtListFragment : Fragment() {
             .show()
     }
 
+    /** Pede confirmação antes de apagar o registro. */
     private fun confirmDelete(record: ThoughtRecord) {
         MaterialAlertDialogBuilder(requireContext())
             .setTitle(R.string.delete_entry_title)
             .setMessage(R.string.delete_entry_message)
             .setPositiveButton(R.string.delete) { _, _ ->
+                // Resultado da exclusão.
                 val result = AppGraph.thoughtRepository.deleteThought(record.id)
                 result.onSuccess {
                     reloadThoughts()
@@ -340,13 +401,25 @@ class ThoughtListFragment : Fragment() {
     }
 
     companion object {
+        /** Nome usado para achar esta tela na pilha. */
         const val TAG = "ThoughtListFragment"
+
+        /** Chave do primeiro dia do período. */
         private const val STATE_FROM = "period_from"
+
+        /** Chave do último dia do período. */
         private const val STATE_TO = "period_to"
+
+        /** Chave do texto da busca. */
         private const val STATE_SEARCH = "search_term"
+
+        /** Chave da emoção filtrada. */
         private const val STATE_EMOTION = "emotion_filter"
+
+        /** Chave de quantos cards estavam visíveis. */
         private const val STATE_VISIBLE_LIMIT = "visible_limit"
 
+        /** Abre o diário já filtrado entre duas datas. */
         fun newInstance(from: LocalDate, to: LocalDate) = ThoughtListFragment().apply {
             arguments = Bundle().apply {
                 putString(STATE_FROM, from.toString())

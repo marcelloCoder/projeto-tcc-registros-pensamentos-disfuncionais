@@ -1,0 +1,28 @@
+<resources>
+    <string name="pdf_generate">Gerar PDF de todos os registros</string>
+    <string name="pdf_export_hint">Inclui todos os registros da sua conta, de todas as datas.</string>
+    <string name="pdf_generating">Gerando PDF…</string>
+    <string name="pdf_ready">PDF pronto</string>
+    <string name="pdf_ready_message">Seus registros foram organizados por data. Você pode salvar o arquivo ou compartilhá-lo em outro aplicativo.</string>
+    <string name="pdf_share">Compartilhar PDF</string>
+    <string name="pdf_save">Salvar PDF</string>
+    <string name="pdf_saved">PDF salvo no local escolhido.</string>
+    <string name="pdf_error">Não foi possível gerar o PDF. Tente novamente.</string>
+    <string name="pdf_save_error">Não foi possível salvar o PDF. Tente escolher outro local.</string>
+    <string name="pdf_share_error">Não foi possível abrir o compartilhamento neste aparelho.</string>
+    <string name="pdf_empty">Adicione um registro ao diário para gerar seu PDF.</string>
+    <string name="pdf_report_title">Registros de pensamentos</string>
+    <string name="pdf_generated_at">Gerado em %1$s</string>
+    <string name="pdf_date_heading">Data: %1$s</string>
+    <string name="pdf_record_heading">Registro %1$d - %2$s</string>
+    <string name="pdf_situation">Situação - eventos ou recordações</string>
+    <string name="pdf_sensation">Sensação aflitiva</string>
+    <string name="pdf_belief">Quanto acreditou no pensamento</string>
+    <string name="pdf_intensity">Intensidade da emoção</string>
+    <string name="pdf_not_provided">Não informado</string>
+    <string name="pdf_page_number">Página %1$d</string>
+    <plurals name="pdf_record_count">
+        <item quantity="one">%1$d registro · Todas as datas · Mais recentes primeiro</item>
+        <item quantity="other">%1$d registros · Todas as datas · Mais recentes primeiro</item>
+    </plurals>
+</resources>

@@ -120,7 +120,6 @@
     <string name="summary_weekly">Registros por semana</string>
     <string name="summary_week_hint">De segunda a domingo, considerando apenas os dias do período selecionado.</string>
     <string name="summary_empty">Nenhum registro neste período. Escolha outras datas ou registre um pensamento no diário.</string>
-    <string name="summary_view_records">Ver registros do período</string>
     <string name="period_invalid">A data inicial deve ser anterior ou igual à data final.</string>
     <string name="period_clear">Mostrar todas as datas</string>
     <string name="period_active">Período: %1$s a %2$s</string>

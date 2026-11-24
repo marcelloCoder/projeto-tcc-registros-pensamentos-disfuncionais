@@ -12,17 +12,19 @@ import org.junit.Assume.assumeTrue
 import org.junit.Test
 import org.junit.runner.RunWith
 
-/** Explicit opt-in: ordinary tests do not make network calls or consume Gemini quota. */
+/** Teste opcional no celular: só roda quando alguém pede para falar com a IA. */
 @RunWith(AndroidJUnit4::class)
 class MotivationIntegrationTest {
+    /** Pede frases reais e confere se elas são curtas e úteis. Os testes comuns não gastam cota. */
     @Test
     fun generatesUsablePhrasesWithRegisteredAppCheckToken() = runBlocking {
         assumeTrue(InstrumentationRegistry.getArguments().getString("verifyAi") == "true")
         AppGraph.initialize(InstrumentationRegistry.getInstrumentation().targetContext)
+        // Frases recebidas, ou um erro sem endereço, chave ou identificador.
         val phrases = try {
             withTimeout(30_000L) { MotivationService.generatePhrases() }
         } catch (error: Exception) {
-            // Keep cloud diagnostics useful without exposing URLs, credentials or project IDs.
+            // Mantém o diagnóstico útil sem mostrar endereço, senha ou id do projeto.
             val safeMessage = error.message.orEmpty()
                 .replace(Regex("https?://\\S+"), "[URL omitida]")
                 .replace(Regex("AIza[\\w-]+"), "[chave omitida]")

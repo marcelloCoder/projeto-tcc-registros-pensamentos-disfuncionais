@@ -21,6 +21,7 @@
             android:gravity="center_vertical"
             android:orientation="horizontal">
 
+            <!-- Volta para a tela anterior. -->
             <ImageButton
                 android:id="@+id/buttonBack"
                 android:layout_width="44dp"
@@ -38,6 +39,7 @@
                 android:layout_weight="1"
                 android:orientation="vertical">
 
+                <!-- Título da tela: novo registro ou editar. -->
                 <TextView
                     android:id="@+id/textScreenTitle"
                     android:layout_width="match_parent"
@@ -46,6 +48,7 @@
                     android:textSize="24sp"
                     android:textStyle="bold" />
 
+                <!-- Texto curto que explica o formulário. -->
                 <TextView
                     android:id="@+id/textScreenBody"
                     android:layout_width="match_parent"
@@ -85,6 +88,7 @@
                     android:layout_marginTop="12dp"
                     android:orientation="horizontal">
 
+                    <!-- Abre o calendário. -->
                     <com.google.android.material.button.MaterialButton
                         android:id="@+id/buttonPickDate"
                         style="@style/Widget.Material3.Button.OutlinedButton"
@@ -93,6 +97,7 @@
                         android:layout_marginEnd="8dp"
                         android:layout_weight="1" />
 
+                    <!-- Abre o relógio. -->
                     <com.google.android.material.button.MaterialButton
                         android:id="@+id/buttonPickTime"
                         style="@style/Widget.Material3.Button.OutlinedButton"
@@ -120,6 +125,7 @@
                     android:textColor="@color/text_primary"
                     android:textSize="16sp" />
 
+                <!-- Caixa da situação. -->
                 <com.google.android.material.textfield.TextInputLayout
                     android:id="@+id/inputLayoutSituation"
                     style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
@@ -128,6 +134,7 @@
                     android:layout_marginTop="8dp"
                     android:hint="@string/situation_events_hint">
 
+                    <!-- Campo do que aconteceu. -->
                     <com.google.android.material.textfield.TextInputEditText
                         android:id="@+id/inputSituation"
                         android:layout_width="match_parent"
@@ -146,6 +153,7 @@
                     android:textColor="@color/text_primary"
                     android:textSize="16sp" />
 
+                <!-- Caixa da sensação física. Pode ficar vazia. -->
                 <com.google.android.material.textfield.TextInputLayout
                     android:id="@+id/inputLayoutDistressingSensation"
                     style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
@@ -154,6 +162,7 @@
                     android:layout_marginTop="8dp"
                     android:hint="@string/situation_sensation_hint">
 
+                    <!-- Campo da sensação no corpo. -->
                     <com.google.android.material.textfield.TextInputEditText
                         android:id="@+id/inputDistressingSensation"
                         android:layout_width="match_parent"
@@ -181,6 +190,7 @@
                     android:textColor="@color/text_primary"
                     android:textSize="16sp" />
 
+                <!-- Caixa do pensamento automático. -->
                 <com.google.android.material.textfield.TextInputLayout
                     android:id="@+id/inputLayoutAutomaticThinking"
                     style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
@@ -189,6 +199,7 @@
                     android:layout_marginTop="8dp"
                     android:hint="@string/automatic_thinking">
 
+                    <!-- Campo do pensamento que passou pela cabeça. -->
                     <com.google.android.material.textfield.TextInputEditText
                         android:id="@+id/inputAutomaticThinking"
                         android:layout_width="match_parent"
@@ -214,6 +225,7 @@
                     android:text="@string/thought_belief_hint"
                     android:textColor="@color/text_muted" />
 
+                <!-- Números de 0 a 10 da crença no pensamento. -->
                 <com.google.android.material.chip.ChipGroup
                     android:id="@+id/chipGroupBelief"
                     android:layout_width="match_parent"
@@ -223,6 +235,7 @@
                     app:singleSelection="true"
                     app:selectionRequired="true" />
 
+                <!-- Aviso se a crença não foi escolhida. -->
                 <TextView
                     android:id="@+id/textBeliefError"
                     android:layout_width="match_parent"
@@ -248,6 +261,7 @@
                     android:text="@string/emotion_picker_hint"
                     android:textColor="@color/text_muted" />
 
+                <!-- Grade das emoções. Os cards são criados no código. -->
                 <GridLayout
                     android:id="@+id/emotionGrid"
                     android:layout_width="match_parent"
@@ -255,6 +269,7 @@
                     android:layout_marginTop="12dp"
                     android:columnCount="3" />
 
+                <!-- Nome da emoção escolhida. -->
                 <TextView
                     android:id="@+id/textEmotionSelection"
                     android:layout_width="match_parent"
@@ -263,6 +278,7 @@
                     android:accessibilityLiveRegion="polite"
                     android:textColor="@color/text_primary" />
 
+                <!-- Aviso se nenhuma emoção foi escolhida. -->
                 <TextView
                     android:id="@+id/textEmotionError"
                     android:layout_width="match_parent"
@@ -290,6 +306,7 @@
                     android:text="@string/emotion_intensity_hint"
                     android:textColor="@color/text_muted" />
 
+                <!-- Números de 0 a 10 da força da emoção. -->
                 <com.google.android.material.chip.ChipGroup
                     android:id="@+id/chipGroupIntensity"
                     android:layout_width="match_parent"
@@ -299,6 +316,7 @@
                     app:singleSelection="true"
                     app:selectionRequired="true" />
 
+                <!-- Aviso se a intensidade não foi escolhida. -->
                 <TextView
                     android:id="@+id/textIntensityError"
                     android:layout_width="match_parent"
@@ -308,6 +326,7 @@
                     android:textColor="@color/danger"
                     android:visibility="gone" />
 
+                <!-- Grava o registro. -->
                 <com.google.android.material.button.MaterialButton
                     android:id="@+id/buttonSave"
                     android:layout_width="match_parent"
@@ -315,6 +334,7 @@
                     android:layout_marginTop="22dp"
                     android:text="@string/save_entry" />
 
+                <!-- Apaga o registro. Só aparece na edição. -->
                 <com.google.android.material.button.MaterialButton
                     android:id="@+id/buttonDelete"
                     style="@style/Widget.Material3.Button.OutlinedButton"

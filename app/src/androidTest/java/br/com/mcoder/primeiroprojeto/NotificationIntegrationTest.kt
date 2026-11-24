@@ -14,29 +14,37 @@ import org.junit.Test
 import org.junit.runner.RunWith
 import java.time.ZonedDateTime
 
-/** Opt-in integration check: posts test notifications without creating diary records. */
+/** Teste opcional no celular: mostra avisos de teste sem criar registros de verdade. */
 @RunWith(AndroidJUnit4::class)
 class NotificationIntegrationTest {
+    /** Envia o lembrete e o parabéns, e confirma que sair da conta cancela os dois. */
     @Test fun deliversDailyAndCongratulationsAndCancelsOnLogout() {
         assumeTrue(InstrumentationRegistry.getArguments().getString("verifyNotifications") == "true")
+        // Ferramentas do teste no aparelho.
         val instrumentation = InstrumentationRegistry.getInstrumentation()
+        // Contexto do app.
         val context = instrumentation.targetContext
         if (Build.VERSION.SDK_INT >= 33) {
             instrumentation.uiAutomation.executeShellCommand("pm grant ${context.packageName} android.permission.POST_NOTIFICATIONS").use {
                 android.os.ParcelFileDescriptor.AutoCloseInputStream(it).readBytes()
             }
         }
+        // Preferências separadas, para não misturar com as do app real.
         val preferences = context.getSharedPreferences("notification_integration_test", Context.MODE_PRIVATE)
         preferences.edit().clear().commit()
+        // Fica falso quando o teste simula a saída da conta.
         var loggedIn = true
+        // Avisos com uma conta falsa de teste.
         val notifications = AppNotifications(context, {
             if (loggedIn) UserAccount("notification-test", "Ana Teste", "", "", 0L) else null
         }, "notification_integration_test")
+        // Serviço que lista os avisos ativos.
         val manager = context.getSystemService(NotificationManager::class.java)
         try {
             notifications.createChannels()
             assertTrue(notifications.canNotify(AppNotifications.DAILY_CHANNEL))
             notifications.deliverDaily(ZonedDateTime.now().withHour(9).withMinute(5))
+            // Aviso diário que apareceu na barra.
             val daily = manager.activeNotifications.single { it.notification.channelId == AppNotifications.DAILY_CHANNEL }
             assertTrue(daily.notification.extras.getString(Notification.EXTRA_TITLE).orEmpty().contains("Ana"))
             assertTrue(daily.notification.extras.getString(Notification.EXTRA_TEXT).orEmpty().isNotBlank())
@@ -44,6 +52,7 @@ class NotificationIntegrationTest {
             assertNotNull(daily.notification.contentIntent)
 
             notifications.celebrateRecord(null, "notification-test-record")
+            // Aviso de registro salvo.
             val saved = manager.activeNotifications.single { it.notification.channelId == AppNotifications.SAVED_CHANNEL }
             assertTrue(saved.notification.extras.getString(Notification.EXTRA_TITLE).orEmpty().contains("Parabéns"))
             manager.cancel(saved.id)

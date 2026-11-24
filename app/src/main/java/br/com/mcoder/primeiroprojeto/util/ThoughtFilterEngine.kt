@@ -6,18 +6,26 @@ import java.util.Locale
 import java.time.Instant
 import java.time.ZoneId
 
+/** Filtra e ordena os registros do diário. */
 object ThoughtFilterEngine {
+    /**
+     * Devolve só os registros que passam no período, na emoção e no texto.
+     * Os mais recentes vêm primeiro.
+     */
     fun apply(
         records: List<ThoughtRecord>,
         query: ThoughtQuery,
         zone: ZoneId = ZoneId.systemDefault()
     ): List<ThoughtRecord> {
+        // Texto da busca, sem espaços e em minúsculas.
         val searchTerm = query.searchTerm.trim().lowercase(Locale.getDefault())
+        // Emoção escolhida no filtro, sem espaços nas pontas.
         val emotionFilter = query.emotion.trim()
 
         return records
             .asSequence()
             .filter { record ->
+                // Dia do registro no fuso informado.
                 val date = Instant.ofEpochMilli(record.dateTimeMillis).atZone(zone).toLocalDate()
                 (query.dateFrom == null || !date.isBefore(query.dateFrom)) &&
                     (query.dateTo == null || !date.isAfter(query.dateTo))
@@ -40,7 +48,9 @@ object ThoughtFilterEngine {
             .toList()
     }
 
+    /** Lista de emoções para o filtro, começando por "Todas as emoções". */
     fun emotionOptions(records: List<ThoughtRecord>): List<String> {
+        // Emoções que aparecem nos registros, sem repetir e em ordem.
         val options = records
             .map { it.emotional.trim() }
             .filter { it.isNotBlank() }

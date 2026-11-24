@@ -51,6 +51,7 @@
                     android:textColor="@color/text_muted"
                     android:textStyle="bold" />
 
+                <!-- Título que muda entre entrar e criar conta. -->
                 <TextView
                     android:id="@+id/textTitle"
                     android:layout_width="wrap_content"
@@ -60,6 +61,7 @@
                     android:textSize="30sp"
                     android:textStyle="bold" />
 
+                <!-- Texto de apoio abaixo do título. -->
                 <TextView
                     android:id="@+id/textBody"
                     android:layout_width="match_parent"
@@ -87,6 +89,7 @@
                 android:orientation="vertical"
                 android:padding="24dp">
 
+                <!-- Troca entre entrar e criar conta. -->
                 <com.google.android.material.button.MaterialButtonToggleGroup
                     android:id="@+id/toggleMode"
                     android:layout_width="match_parent"
@@ -94,6 +97,7 @@
                     app:selectionRequired="true"
                     app:singleSelection="true">
 
+                    <!-- Aba de entrar. -->
                     <com.google.android.material.button.MaterialButton
                         android:id="@+id/buttonModeLogin"
                         style="@style/Widget.Material3.Button.OutlinedButton"
@@ -102,6 +106,7 @@
                         android:layout_weight="1"
                         android:text="@string/sign_in" />
 
+                    <!-- Aba de criar conta. -->
                     <com.google.android.material.button.MaterialButton
                         android:id="@+id/buttonModeRegister"
                         style="@style/Widget.Material3.Button.OutlinedButton"
@@ -111,6 +116,7 @@
                         android:text="@string/create_account" />
                 </com.google.android.material.button.MaterialButtonToggleGroup>
 
+                <!-- Caixa do nome. Só aparece no cadastro. -->
                 <com.google.android.material.textfield.TextInputLayout
                     android:id="@+id/inputLayoutName"
                     style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
@@ -119,6 +125,7 @@
                     android:layout_marginTop="18dp"
                     android:hint="@string/full_name">
 
+                    <!-- Campo do nome. -->
                     <com.google.android.material.textfield.TextInputEditText
                         android:id="@+id/inputName"
                         android:layout_width="match_parent"
@@ -126,6 +133,7 @@
                         android:inputType="textPersonName" />
                 </com.google.android.material.textfield.TextInputLayout>
 
+                <!-- Caixa do e-mail. -->
                 <com.google.android.material.textfield.TextInputLayout
                     android:id="@+id/inputLayoutEmail"
                     style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
@@ -134,6 +142,7 @@
                     android:layout_marginTop="18dp"
                     android:hint="@string/email_address">
 
+                    <!-- Campo do e-mail. -->
                     <com.google.android.material.textfield.TextInputEditText
                         android:id="@+id/inputEmail"
                         android:layout_width="match_parent"
@@ -141,6 +150,7 @@
                         android:inputType="textEmailAddress" />
                 </com.google.android.material.textfield.TextInputLayout>
 
+                <!-- Caixa da senha. -->
                 <com.google.android.material.textfield.TextInputLayout
                     android:id="@+id/inputLayoutPassword"
                     style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
@@ -149,6 +159,7 @@
                     android:layout_marginTop="18dp"
                     android:hint="@string/password">
 
+                    <!-- Campo da senha. -->
                     <com.google.android.material.textfield.TextInputEditText
                         android:id="@+id/inputPassword"
                         android:layout_width="match_parent"
@@ -156,6 +167,7 @@
                         android:inputType="textPassword" />
                 </com.google.android.material.textfield.TextInputLayout>
 
+                <!-- Caixa da confirmação. Só aparece no cadastro. -->
                 <com.google.android.material.textfield.TextInputLayout
                     android:id="@+id/inputLayoutConfirmPassword"
                     style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
@@ -164,6 +176,7 @@
                     android:layout_marginTop="18dp"
                     android:hint="@string/confirm_password">
 
+                    <!-- Campo que repete a senha. -->
                     <com.google.android.material.textfield.TextInputEditText
                         android:id="@+id/inputConfirmPassword"
                         android:layout_width="match_parent"
@@ -171,6 +184,7 @@
                         android:inputType="textPassword" />
                 </com.google.android.material.textfield.TextInputLayout>
 
+                <!-- Botão principal: entrar ou criar a conta. -->
                 <com.google.android.material.button.MaterialButton
                     android:id="@+id/buttonPrimary"
                     android:layout_width="match_parent"
@@ -179,6 +193,7 @@
                     android:paddingTop="12dp"
                     android:paddingBottom="12dp" />
 
+                <!-- Atalho para a outra aba. -->
                 <com.google.android.material.button.MaterialButton
                     android:id="@+id/buttonSecondary"
                     style="@style/Widget.Material3.Button.TextButton"

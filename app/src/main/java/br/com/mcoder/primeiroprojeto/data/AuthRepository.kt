@@ -6,9 +6,16 @@ import br.com.mcoder.primeiroprojeto.util.InputValidators
 import br.com.mcoder.primeiroprojeto.util.PasswordHasher
 import java.util.Locale
 
-class AuthRepository(private val storage: AppStorage) {
+/** Cria conta, entra, descobre quem está logado e sai. Tudo fica neste aparelho. */
+class AuthRepository(
+    /** Onde as contas e a sessão ficam gravadas. */
+    private val storage: AppStorage
+) {
+    /** Cria a conta, guarda a senha embaralhada e já deixa a pessoa logada. */
     fun register(name: String, email: String, password: String): Result<UserAccount> {
+        // Nome sem espaços nas pontas.
         val cleanName = name.trim()
+        // E-mail em minúsculas, para não criar duas contas iguais.
         val normalizedEmail = email.trim().lowercase(Locale.US)
 
         if (cleanName.isBlank()) {
@@ -21,11 +28,13 @@ class AuthRepository(private val storage: AppStorage) {
             return failure("A senha deve ter pelo menos 6 caracteres.")
         }
 
+        // Contas já salvas, em uma lista que pode receber a nova.
         val users = storage.loadUsers().toMutableList()
         if (users.any { it.email == normalizedEmail }) {
             return failure("Já existe uma conta com este e-mail.")
         }
 
+        // Conta nova, com senha já transformada em código.
         val user = UserAccount(
             id = IdGenerator.next("user"),
             name = cleanName,
@@ -40,8 +49,11 @@ class AuthRepository(private val storage: AppStorage) {
         return Result.success(user)
     }
 
+    /** Confere e-mail e senha e, se baterem, deixa a pessoa logada. */
     fun login(email: String, password: String): Result<UserAccount> {
+        // E-mail em minúsculas, do mesmo jeito do cadastro.
         val normalizedEmail = email.trim().lowercase(Locale.US)
+        // Conta com esse e-mail, ou erro se não existir.
         val user = storage.loadUsers().firstOrNull { it.email == normalizedEmail }
             ?: return failure("Nenhuma conta foi encontrada com este e-mail.")
 
@@ -53,15 +65,19 @@ class AuthRepository(private val storage: AppStorage) {
         return Result.success(user)
     }
 
+    /** Devolve a conta logada. Vazio se a sessão não existir ou a conta sumiu. */
     fun getCurrentUser(): UserAccount? {
+        // Id guardado na última entrada. Vazio significa que ninguém está logado.
         val userId = storage.loadSessionUserId() ?: return null
         return storage.loadUsers().firstOrNull { it.id == userId }
     }
 
+    /** Apaga a sessão. A conta continua salva para um próximo login. */
     fun logout() {
         storage.saveSessionUserId(null)
     }
 
+    /** Empacota uma mensagem de erro para as telas mostrarem. */
     private fun <T> failure(message: String): Result<T> {
         return Result.failure(IllegalArgumentException(message))
     }

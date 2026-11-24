@@ -6,16 +6,13 @@ import org.junit.Assert.assertEquals
 import org.junit.Test
 import org.junit.runner.RunWith
 
-/**
- * Instrumented test, which will execute on an Android device.
- *
- * See [testing documentation](http://d.android.com/tools/testing).
- */
+/** Teste de exemplo que roda em um celular ou emulador. */
 @RunWith(AndroidJUnit4::class)
 class ExampleInstrumentedTest {
+    /** Confere se o teste está apontando para este app. */
     @Test
     fun useAppContext() {
-        // Context of the app under test.
+        // Contexto do app que está sendo testado.
         val appContext = InstrumentationRegistry.getInstrumentation().targetContext
         assertEquals("br.com.mcoder.primeiroprojeto", appContext.packageName)
     }

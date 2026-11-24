@@ -1,17 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Abas da barra inferior. -->
 <menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Abre a lista de registros. -->
     <item
         android:id="@+id/navigation_entries"
         android:icon="@android:drawable/ic_menu_agenda"
         android:title="@string/nav_entries" />
+    <!-- Abre o formulário de um registro novo. -->
     <item
         android:id="@+id/navigation_capture"
         android:icon="@android:drawable/ic_input_add"
         android:title="@string/nav_capture" />
+    <!-- Abre o resumo do período. -->
     <item
         android:id="@+id/navigation_summary"
         android:icon="@android:drawable/ic_menu_sort_by_size"
         android:title="@string/nav_summary" />
+    <!-- Abre os dados da conta. -->
     <item
         android:id="@+id/navigation_profile"
         android:icon="@android:drawable/ic_menu_manage"

@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Lista do diário. O estado vazio começa aqui e depois vai para o rodapé. -->
 <FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
@@ -8,6 +9,7 @@
     android:paddingEnd="20dp"
     android:paddingBottom="12dp">
 
+    <!-- Cards dos registros, com cabeçalho e rodapé. -->
     <ListView
         android:id="@+id/listThoughts"
         android:layout_width="match_parent"
@@ -20,6 +22,7 @@
         android:listSelector="@android:color/transparent"
         android:paddingBottom="24dp" />
 
+        <!-- Mensagem quando não há registros ou o filtro não acha nada. -->
         <LinearLayout
             android:id="@+id/layoutEmpty"
             android:layout_width="match_parent"
@@ -30,6 +33,7 @@
             android:orientation="vertical"
             android:padding="32dp">
 
+            <!-- Título do estado vazio. -->
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
@@ -39,6 +43,7 @@
                 android:textSize="20sp"
                 android:textStyle="bold" />
 
+            <!-- Explicação curta abaixo do título. -->
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"

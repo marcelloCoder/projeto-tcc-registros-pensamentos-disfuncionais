@@ -1,15 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Rodapé da lista: estado vazio e botão de ver mais. -->
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:orientation="vertical">
 
+    <!-- Lugar para onde a mensagem de lista vazia é movida. -->
     <FrameLayout
         android:id="@+id/emptyContainer"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:visibility="gone" />
 
+    <!-- Contagem do que ainda falta e o botão da próxima leva. -->
     <LinearLayout
         android:id="@+id/layoutPagination"
         android:layout_width="match_parent"
@@ -20,6 +23,7 @@
         android:paddingBottom="8dp"
         android:visibility="gone">
 
+        <!-- Quantos registros ainda estão escondidos. -->
         <TextView
             android:id="@+id/textRemaining"
             android:layout_width="match_parent"
@@ -28,6 +32,7 @@
             android:textColor="@color/text_muted"
             android:textSize="13sp" />
 
+        <!-- Mostra mais cinco registros. -->
         <com.google.android.material.button.MaterialButton
             android:id="@+id/buttonShowMore"
             style="@style/Widget.Material3.Button.OutlinedButton"

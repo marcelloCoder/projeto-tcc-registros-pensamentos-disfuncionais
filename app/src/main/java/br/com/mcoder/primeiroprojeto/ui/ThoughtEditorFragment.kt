@@ -31,19 +31,34 @@ import com.google.android.material.snackbar.Snackbar
 import java.util.Calendar
 import kotlin.math.roundToInt
 
+/** Formulário para criar ou editar um registro de pensamento. */
 class ThoughtEditorFragment : Fragment() {
+    /** Avisa a tela principal quando o registro é salvo ou apagado. */
     interface Callbacks {
+        /** Pedido para voltar ao diário depois de salvar. */
         fun onThoughtSaved()
+
+        /** Pedido para voltar ao diário depois de apagar. */
         fun onThoughtDeleted()
     }
 
+    /** Id do registro em edição. Vazio quando o formulário é de um registro novo. */
     val recordId: String?
         get() = arguments?.getString(ARG_RECORD_ID)
 
+    /** Ligação com o layout. Fica vazia quando a tela é destruída. */
     private var _binding: FragmentThoughtEditorBinding? = null
+
+    /** Atalho para o layout. */
     private val binding get() = _binding!!
+
+    /** Data e hora do registro. Em um registro novo, acompanha o relógio. */
     private var dateTimeSelection = ThoughtDateTimeSelection()
+
+    /** Agenda a atualização do relógio na thread da tela. */
     private val clockHandler = Handler(Looper.getMainLooper())
+
+    /** Atualiza os botões de data e hora a cada segundo, enquanto a hora não for fixada. */
     private val clockTick = object : Runnable {
         override fun run() {
             if (_binding == null) return
@@ -51,11 +66,20 @@ class ThoughtEditorFragment : Fragment() {
             clockHandler.postDelayed(this, 1_000L)
         }
     }
+
+    /** Emoção escolhida nos cards. */
     private var emotionSelection = EmotionSelection()
+
+    /** Força da emoção, de 0 a 10. Vazio até a pessoa escolher. */
     private var selectedIntensity: Int? = null
+
+    /** Quanto a pessoa acredita no pensamento, de 0 a 10. Vazio até escolher. */
     private var selectedBelief: Int? = null
+
+    /** Cards das emoções, para pintar o selecionado. */
     private val emotionCards = mutableMapOf<EmotionOption, ItemEmotionBinding>()
 
+    /** Infla o layout do formulário. */
     override fun onCreateView(
         inflater: LayoutInflater,
         container: ViewGroup?,
@@ -65,6 +89,7 @@ class ThoughtEditorFragment : Fragment() {
         return binding.root
     }
 
+    /** Preenche o formulário com o registro salvo ou com o rascunho da rotação da tela. */
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
 
@@ -76,7 +101,9 @@ class ThoughtEditorFragment : Fragment() {
         binding.buttonSave.setOnClickListener { saveThought() }
         binding.buttonDelete.setOnClickListener { confirmDelete() }
 
+        // Registro antigo, se esta tela foi aberta para edição.
         val record = recordId?.let(AppGraph.thoughtRepository::getThought)
+        // Hora fixa restaurada, ou a hora do registro antigo.
         val fixedTime = if (savedInstanceState?.containsKey(STATE_FIXED_TIME) == true) {
             savedInstanceState.getLong(STATE_FIXED_TIME)
         } else {
@@ -116,17 +143,20 @@ class ThoughtEditorFragment : Fragment() {
         updateDateTimeButtons()
     }
 
+    /** Religa o relógio quando a tela volta. */
     override fun onResume() {
         super.onResume()
         clockHandler.removeCallbacks(clockTick)
         clockTick.run()
     }
 
+    /** Para o relógio quando a tela sai de vista. */
     override fun onPause() {
         clockHandler.removeCallbacks(clockTick)
         super.onPause()
     }
 
+    /** Para o relógio e solta o layout. */
     override fun onDestroyView() {
         clockHandler.removeCallbacks(clockTick)
         super.onDestroyView()
@@ -134,6 +164,7 @@ class ThoughtEditorFragment : Fragment() {
         _binding = null
     }
 
+    /** Guarda emoção, intensidade, crença e hora para sobreviver à rotação. */
     override fun onSaveInstanceState(outState: Bundle) {
         super.onSaveInstanceState(outState)
         outState.putString(STATE_EMOTION, emotionSelection.value)
@@ -142,8 +173,10 @@ class ThoughtEditorFragment : Fragment() {
         dateTimeSelection.fixedTimeMillis?.let { outState.putLong(STATE_FIXED_TIME, it) }
     }
 
+    /** Cria um chip para cada número de 0 a 10 da crença. */
     private fun setupBeliefPicker() {
         ThoughtBelief.range.forEach { belief ->
+            // Chip de um número da escala.
             val chip = ItemIntensityBinding.inflate(layoutInflater, binding.chipGroupBelief, false).root
             chip.id = View.generateViewId()
             chip.tag = belief
@@ -160,8 +193,10 @@ class ThoughtEditorFragment : Fragment() {
         }
     }
 
+    /** Cria um chip para cada número de 0 a 10 da intensidade. */
     private fun setupIntensityPicker() {
         EmotionIntensity.range.forEach { intensity ->
+            // Chip de um número da escala.
             val chip = ItemIntensityBinding.inflate(layoutInflater, binding.chipGroupIntensity, false).root
             chip.id = View.generateViewId()
             chip.tag = intensity
@@ -178,8 +213,10 @@ class ThoughtEditorFragment : Fragment() {
         }
     }
 
+    /** Monta a grade de emoções e marca a que já estava escolhida. */
     private fun setupEmotionPicker() {
         EmotionOption.entries.forEachIndexed { index, option ->
+            // Card de uma emoção.
             val item = ItemEmotionBinding.inflate(layoutInflater, binding.emotionGrid, false)
             item.root.layoutParams = GridLayout.LayoutParams(
                 GridLayout.spec(index / binding.emotionGrid.columnCount, GridLayout.FILL),
@@ -204,8 +241,10 @@ class ThoughtEditorFragment : Fragment() {
         updateEmotionSelection()
     }
 
+    /** Pinta o card escolhido e mostra o nome da emoção. */
     private fun updateEmotionSelection() {
         emotionCards.forEach { (option, item) ->
+            // Verdadeiro no card da emoção atual.
             val selected = emotionSelection.selectedOption == option
             item.root.isChecked = selected
             item.root.strokeWidth = dp(if (selected) 2 else 1)
@@ -224,10 +263,13 @@ class ThoughtEditorFragment : Fragment() {
         )
     }
 
+    /** Converte um número de dp para pixels desta tela. */
     private fun dp(value: Int): Int = (value * resources.displayMetrics.density).roundToInt()
 
+    /** Confere os campos obrigatórios e grava o registro. */
     private fun saveThought() {
         clearErrors()
+        // Verdadeiro se algum campo obrigatório ficou vazio.
         var hasError = false
 
         if (binding.inputSituation.text.isNullOrBlank()) {
@@ -254,6 +296,7 @@ class ThoughtEditorFragment : Fragment() {
             return
         }
 
+        // Resultado da gravação: registro salvo ou mensagem de erro.
         val result = AppGraph.thoughtRepository.saveThought(
             ThoughtDraft(
                 id = recordId,
@@ -276,12 +319,15 @@ class ThoughtEditorFragment : Fragment() {
         }
     }
 
+    /** Pede confirmação e apaga o registro em edição. */
     private fun confirmDelete() {
+        // Id do registro. Registro novo não tem o que apagar.
         val currentRecordId = recordId ?: return
         MaterialAlertDialogBuilder(requireContext())
             .setTitle(R.string.delete_entry_title)
             .setMessage(R.string.delete_entry_message)
             .setPositiveButton(R.string.delete) { _, _ ->
+                // Resultado da exclusão.
                 val result = AppGraph.thoughtRepository.deleteThought(currentRecordId)
                 result.onSuccess {
                     (activity as? Callbacks)?.onThoughtDeleted()
@@ -293,7 +339,9 @@ class ThoughtEditorFragment : Fragment() {
             .show()
     }
 
+    /** Abre o calendário e fixa o dia escolhido, mantendo a hora. */
     private fun openDatePicker() {
+        // Calendário posicionado na data atual do registro.
         val calendar = Calendar.getInstance().apply {
             timeInMillis = dateTimeSelection.currentTimeMillis()
         }
@@ -312,7 +360,9 @@ class ThoughtEditorFragment : Fragment() {
         ).show()
     }
 
+    /** Abre o relógio e fixa a hora escolhida, mantendo o dia. */
     private fun openTimePicker() {
+        // Calendário posicionado na hora atual do registro.
         val calendar = Calendar.getInstance().apply {
             timeInMillis = dateTimeSelection.currentTimeMillis()
         }
@@ -332,12 +382,15 @@ class ThoughtEditorFragment : Fragment() {
         ).show()
     }
 
+    /** Escreve a data e a hora nos botões. */
     private fun updateDateTimeButtons() {
+        // Instante que os botões devem mostrar.
         val timestamp = dateTimeSelection.currentTimeMillis()
         binding.buttonPickDate.text = DateTimeFormatterUtil.formatDate(timestamp)
         binding.buttonPickTime.text = DateTimeFormatterUtil.formatTime(timestamp)
     }
 
+    /** Apaga as mensagens de campo obrigatório. */
     private fun clearErrors() {
         binding.inputLayoutSituation.error = null
         binding.inputLayoutAutomaticThinking.error = null
@@ -347,13 +400,25 @@ class ThoughtEditorFragment : Fragment() {
     }
 
     companion object {
+        /** Chave do id do registro nos argumentos da tela. */
         private const val ARG_RECORD_ID = "record_id"
+
+        /** Chave da emoção escolhida. */
         private const val STATE_EMOTION = "selected_emotion"
+
+        /** Chave da intensidade. -1 significa que ainda não foi escolhida. */
         private const val STATE_INTENSITY = "selected_intensity"
+
+        /** Chave da crença. -1 significa que ainda não foi escolhida. */
         private const val STATE_BELIEF = "selected_belief"
+
+        /** Chave da data e hora já fixadas. */
         private const val STATE_FIXED_TIME = "fixed_date_time"
+
+        /** Nome usado para achar esta tela na pilha. */
         const val TAG = "ThoughtEditorFragment"
 
+        /** Cria a tela vazia ou já apontando para um registro. */
         fun newInstance(recordId: String? = null): ThoughtEditorFragment {
             return ThoughtEditorFragment().apply {
                 arguments = Bundle().apply {

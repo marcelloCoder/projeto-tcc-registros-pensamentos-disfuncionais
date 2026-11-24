@@ -11,16 +11,27 @@ import br.com.mcoder.primeiroprojeto.data.AppGraph
 import br.com.mcoder.primeiroprojeto.databinding.FragmentProfileBinding
 import br.com.mcoder.primeiroprojeto.util.DateTimeFormatterUtil
 
+/** Tela da conta: nome, e-mail, atalhos e saída. */
 class ProfileFragment : Fragment() {
+    /** Ações que a tela principal executa a partir do perfil. */
     interface Callbacks {
+        /** Pedido para sair da conta. */
         fun onLogoutRequested()
+
+        /** Pedido para abrir o diário. */
         fun onOpenThoughtJournal()
+
+        /** Pedido para abrir um registro novo. */
         fun onOpenNewThought()
     }
 
+    /** Ligação com o layout. Fica vazia quando a tela é destruída. */
     private var _binding: FragmentProfileBinding? = null
+
+    /** Atalho para o layout, só enquanto a tela existe. */
     private val binding get() = _binding!!
 
+    /** Infla o layout do perfil. */
     override fun onCreateView(
         inflater: LayoutInflater,
         container: ViewGroup?,
@@ -30,6 +41,7 @@ class ProfileFragment : Fragment() {
         return binding.root
     }
 
+    /** Liga os botões de sair, diário, registro novo e ajustes do celular. */
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
 
@@ -51,17 +63,21 @@ class ProfileFragment : Fragment() {
         }
     }
 
+    /** Atualiza os dados da conta sempre que a tela volta a aparecer. */
     override fun onResume() {
         super.onResume()
         loadProfile()
     }
 
+    /** Solta o layout para não vazar memória. */
     override fun onDestroyView() {
         super.onDestroyView()
         _binding = null
     }
 
+    /** Preenche nome, e-mail e data de cadastro da conta logada. */
     private fun loadProfile() {
+        // Conta atual. Se a sessão sumiu, não preenche nada.
         val user = AppGraph.authRepository.getCurrentUser() ?: return
         binding.textNameValue.text = user.name
         binding.textEmailValue.text = user.email
@@ -69,6 +85,7 @@ class ProfileFragment : Fragment() {
     }
 
     companion object {
+        /** Nome usado para achar esta tela na pilha. */
         const val TAG = "ProfileFragment"
     }
 }

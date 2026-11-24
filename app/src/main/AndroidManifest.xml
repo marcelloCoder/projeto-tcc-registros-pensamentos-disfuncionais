@@ -1,8 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Permissões, tela inicial, avisos e compartilhamento do PDF. -->
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
+    <!-- Internet só para as frases da IA. O diário funciona sem rede. -->
     <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Permissão para mostrar avisos no Android 13 ou mais novo. -->
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <!-- Permite religar o lembrete das 9h depois que o celular reinicia. -->
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
 
     <application
@@ -14,6 +18,17 @@
         android:roundIcon="@drawable/logo"
         android:supportsRtl="true"
         android:theme="@style/Theme.Primeiroprojeto">
+        <!-- Entrega o PDF do cache para outros apps sem deixar a pasta aberta. -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.pdfprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/pdf_file_paths" />
+        </provider>
+        <!-- Recebe o alarme diário e também mudanças de hora ou reinício. -->
         <receiver
             android:name=".notifications.DailyNotificationReceiver"
             android:exported="false">
@@ -24,6 +39,7 @@
                 <action android:name="android.intent.action.TIMEZONE_CHANGED" />
             </intent-filter>
         </receiver>
+        <!-- Única tela do app. Ela troca login, diário, editor, resumo e perfil. -->
         <activity
             android:name=".MainActivity"
             android:exported="true">

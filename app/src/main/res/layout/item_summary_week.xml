@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Uma semana do resumo: período e quantidade de registros. -->
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
@@ -6,6 +7,7 @@
     android:paddingTop="10dp"
     android:paddingBottom="10dp">
 
+    <!-- Datas de início e fim desta linha. -->
     <TextView
         android:id="@+id/textWeekPeriod"
         android:layout_width="match_parent"
@@ -13,6 +15,7 @@
         android:textColor="@color/text_muted"
         android:textSize="13sp" />
 
+    <!-- Quantos registros caíram nesta semana. -->
     <TextView
         android:id="@+id/textWeekCount"
         android:layout_width="match_parent"

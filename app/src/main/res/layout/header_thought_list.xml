@@ -33,6 +33,7 @@
                 android:textColor="@color/primary"
                 android:textStyle="bold" />
 
+            <!-- Saudação com o primeiro nome. -->
             <TextView
                 android:id="@+id/textGreeting"
                 android:layout_width="match_parent"
@@ -51,6 +52,7 @@
                 android:textColor="@color/text_muted"
                 android:textSize="15sp" />
 
+            <!-- Atalho para um registro novo. -->
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/buttonQuickAdd"
                 android:layout_width="wrap_content"
@@ -84,6 +86,7 @@
                 android:textColor="@color/motivation_text"
                 android:textSize="13sp" />
 
+            <!-- Frase de acolhimento que troca com o tempo. -->
             <TextView
                 android:id="@+id/textMotivation"
                 android:layout_width="match_parent"
@@ -94,6 +97,7 @@
                 android:textColor="@color/motivation_text"
                 android:textSize="18sp"
                 android:textStyle="bold" />
+            <!-- Ícone que indica se a frase está carregando, pronta ou indisponível. -->
             <ImageView
                 android:id="@+id/imageMotivationAi"
                 android:layout_width="24dp"
@@ -136,6 +140,7 @@
                     android:textColor="@color/text_muted"
                     android:textSize="13sp" />
 
+                <!-- Quantidade total de registros. -->
                 <TextView
                     android:id="@+id/textThoughtCount"
                     android:layout_width="wrap_content"
@@ -171,6 +176,7 @@
                     android:textColor="@color/text_muted"
                     android:textSize="13sp" />
 
+                <!-- Data do registro mais recente. -->
                 <TextView
                     android:id="@+id/textLatestValue"
                     android:layout_width="wrap_content"
@@ -199,6 +205,7 @@
             android:orientation="vertical"
             android:padding="18dp">
 
+            <!-- Período ativo, quando a lista foi aberta com datas. -->
             <TextView
                 android:id="@+id/textPeriodFilter"
                 android:layout_width="match_parent"
@@ -206,6 +213,7 @@
                 android:textColor="@color/text_primary"
                 android:visibility="gone" />
 
+            <!-- Tira o filtro de período. -->
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/buttonClearPeriod"
                 style="@style/Widget.Material3.Button.TextButton"
@@ -214,6 +222,7 @@
                 android:text="@string/period_clear"
                 android:visibility="gone" />
 
+            <!-- Busca por situação, pensamento, sensação ou emoção. -->
             <androidx.appcompat.widget.SearchView
                 android:id="@+id/searchThoughts"
                 android:layout_width="match_parent"
@@ -221,6 +230,7 @@
                 android:iconifiedByDefault="false"
                 android:queryHint="@string/search_hint" />
 
+            <!-- Filtro da emoção. -->
             <Spinner
                 android:id="@+id/spinnerEmotion"
                 android:layout_width="match_parent"
@@ -234,6 +244,7 @@
         </LinearLayout>
     </com.google.android.material.card.MaterialCardView>
 
+    <!-- Quantos registros a busca está mostrando. -->
     <TextView
         android:id="@+id/textResults"
         android:accessibilityLiveRegion="polite"

@@ -5,14 +5,17 @@ import com.google.firebase.Firebase
 import com.google.firebase.ai.ai
 import com.google.firebase.ai.type.GenerativeBackend
 
+/** Pede frases de acolhimento ao Gemini. O diário não sai do aparelho. */
 object MotivationService {
+    /** Modelo de texto do Firebase, criado só na primeira chamada. */
     private val model by lazy {
         Firebase.ai(backend = GenerativeBackend.googleAI())
             .generativeModel("gemini-3.5-flash-lite")
     }
 
+    /** Pede 20 frases curtas e devolve só as que passam na limpeza. */
     suspend fun generatePhrases(): List<String> {
-        // Only this generic prompt is sent. Diary records and account data stay on device.
+        // Só este pedido genérico é enviado. Registros e dados da conta ficam no aparelho.
         val response = model.generateContent(
             """
             Crie 20 frases diferentes de acolhimento e motivação em português brasileiro

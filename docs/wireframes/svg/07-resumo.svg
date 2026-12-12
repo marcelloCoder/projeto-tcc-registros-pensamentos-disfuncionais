@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="1259" viewBox="0 0 480 1259">
+<title>07 · Resumo</title><desc>Tela do aplicativo · conteúdo completo e rolável</desc>
+<rect width="100%" height="100%" fill="white"/>
+<text x="24" y="28" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#222222" dominant-baseline="text-before-edge">07 · Resumo</text>
+<text x="24" y="70" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#666666" dominant-baseline="text-before-edge">Tela do aplicativo · conteúdo completo e rolável</text>
+<rect x="24" y="118" width="432" height="1109" rx="0" fill="#FFFFFF" stroke="#222222" stroke-width="1.3"/>
+<text x="44" y="138" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#222222" dominant-baseline="text-before-edge">Resumo</text>
+<text x="44" y="185" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">Acompanhe as emoções e a frequência dos seus registros.</text>
+<rect x="44" y="215" width="392" height="238" rx="16" fill="white" stroke="#AAAAAA" stroke-width="1.2"/>
+<text x="62" y="233" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#222222" dominant-baseline="text-before-edge">Período</text>
+<rect x="62" y="271" width="356" height="48" rx="12" fill="white" stroke="#888888" stroke-width="1.2"/>
+<text x="190.5" y="285.0" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#222222" dominant-baseline="text-before-edge">De: 09/09/2026</text>
+<rect x="62" y="329" width="356" height="48" rx="12" fill="white" stroke="#888888" stroke-width="1.2"/>
+<text x="188.0" y="343.0" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#222222" dominant-baseline="text-before-edge">Até: 08/10/2026</text>
+<rect x="62" y="387" width="356" height="48" rx="12" fill="white" stroke="#888888" stroke-width="1.2"/>
+<text x="187.5" y="401.0" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#222222" dominant-baseline="text-before-edge">Últimos 30 dias</text>
+<rect x="44" y="469" width="392" height="56" rx="12" fill="#B93838" stroke="#B93838" stroke-width="1.2"/>
+<text x="130.0" y="487.0" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="white" dominant-baseline="text-before-edge">Gerar PDF de todos os registros</text>
+<text x="44" y="535" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#666666" dominant-baseline="text-before-edge">Inclui todos os registros da sua conta, de todas as datas.</text>
+<rect x="44" y="564" width="392" height="241" rx="16" fill="white" stroke="#AAAAAA" stroke-width="1.2"/>
+<text x="62" y="582" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#666666" dominant-baseline="text-before-edge">Registros no período</text>
+<text x="62" y="613" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#222222" dominant-baseline="text-before-edge">21</text>
+<text x="62" y="665" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#666666" dominant-baseline="text-before-edge">09/09/2026 a 08/10/2026</text>
+<text x="62" y="692" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#222222" dominant-baseline="text-before-edge">Emoção mais frequente</text>
+<text x="62" y="725" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#222222" dominant-baseline="text-before-edge">Ansiedade</text>
+<text x="62" y="768" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#666666" dominant-baseline="text-before-edge">6 registros por emoção</text>
+<rect x="44" y="821" width="392" height="288" rx="16" fill="white" stroke="#AAAAAA" stroke-width="1.2"/>
+<text x="62" y="839" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#222222" dominant-baseline="text-before-edge">Registros por semana</text>
+<text x="62" y="877" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#666666" dominant-baseline="text-before-edge">De segunda a domingo, considerando apenas os dias do</text>
+<text x="62" y="894" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#666666" dominant-baseline="text-before-edge">período selecionado.</text>
+<text x="62" y="921" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">05/10 a 08/10 4 registros</text>
+<text x="62" y="957" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">28/09 a 04/10 6 registros</text>
+<text x="62" y="993" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">21/09 a 27/09 5 registros</text>
+<text x="62" y="1029" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">14/09 a 20/09 4 registros</text>
+<text x="62" y="1065" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">09/09 a 13/09 2 registros</text>
+<polyline points="24,1137 456,1137" fill="none" stroke="#888888" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="71" y="1155" width="18" height="17" rx="3" fill="white" stroke="#666666" stroke-width="1.2"/>
+<text x="63.5" y="1179" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">Diário</text>
+<rect x="177" y="1155" width="18" height="17" rx="3" fill="white" stroke="#666666" stroke-width="1.2"/>
+<text x="161.0" y="1179" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">Registrar</text>
+<rect x="245" y="1145" width="94" height="59" rx="12" fill="#E5E5E5" stroke="#E5E5E5" stroke-width="1.2"/>
+<rect x="283" y="1155" width="18" height="17" rx="3" fill="white" stroke="#666666" stroke-width="1.2"/>
+<text x="268.0" y="1179" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#222222" dominant-baseline="text-before-edge">Resumo</text>
+<rect x="389" y="1155" width="18" height="17" rx="3" fill="white" stroke="#666666" stroke-width="1.2"/>
+<text x="384.0" y="1179" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">Perfil</text>
+</svg>

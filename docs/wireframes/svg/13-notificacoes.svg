@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="720" viewBox="0 0 480 720">
+<title>13 · Notificações</title><desc>Área de notificações do Android · exemplos fictícios</desc>
+<rect width="100%" height="100%" fill="white"/>
+<text x="24" y="28" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#222222" dominant-baseline="text-before-edge">13 · Notificações</text>
+<text x="24" y="70" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#666666" dominant-baseline="text-before-edge">Área de notificações do Android · exemplos fictícios</text>
+<rect x="24" y="118" width="432" height="570" rx="0" fill="#FFFFFF" stroke="#222222" stroke-width="1.3"/>
+<text x="44" y="138" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#222222" dominant-baseline="text-before-edge">Notificações</text>
+<rect x="44" y="182" width="392" height="177" rx="16" fill="white" stroke="#AAAAAA" stroke-width="1.2"/>
+<text x="62" y="200" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#666666" dominant-baseline="text-before-edge">Mind Check · 09:00</text>
+<text x="62" y="227" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#222222" dominant-baseline="text-before-edge">Um momento para você, Ana</text>
+<text x="62" y="261" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">Cada pequeno passo de cuidado com você tem valor.</text>
+<text x="62" y="281" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">Respeite o seu ritmo hoje.</text>
+<rect x="386" y="311" width="28" height="28" rx="6.125" fill="#F5F5F5" stroke="#222222" stroke-width="1.5"/>
+<ellipse cx="395.84375" cy="323.6875" rx="1.09375" ry="1.3125" fill="#222222" stroke="#222222" stroke-width="1"/>
+<ellipse cx="405.46875" cy="323.6875" rx="1.09375" ry="1.3125" fill="#222222" stroke="#222222" stroke-width="1"/>
+<polyline points="406.5625,330.46875 406.4628008791426,331.1904752384282 406.1667328239075,331.8902712206973 405.6832917123354,332.546875 405.0271666579683,333.1403360027597 404.21829368856794,333.65262221671327 403.28125,334.06816808447905 402.2445071905747,334.37434745514145 401.13956616593924,334.56185722345697 400.0,334.625 398.86043383406076,334.56185722345697 397.7554928094253,334.37434745514145 396.71875,334.06816808447905 395.78170631143206,333.65262221671327 394.9728333420317,333.1403360027597 394.3167082876646,332.546875 393.8332671760925,331.8902712206973 393.5371991208574,331.1904752384282 393.4375,330.46875" fill="none" stroke="#222222" stroke-width="0.875" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="44" y="375" width="392" height="177" rx="16" fill="white" stroke="#AAAAAA" stroke-width="1.2"/>
+<text x="62" y="393" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#666666" dominant-baseline="text-before-edge">Mind Check · Agora</text>
+<text x="62" y="420" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#222222" dominant-baseline="text-before-edge">Parabéns pelo seu passo, Ana!</text>
+<text x="62" y="454" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">Você reservou um momento para se ouvir. Esse</text>
+<text x="62" y="474" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">cuidado com você merece ser reconhecido.</text>
+<rect x="386" y="504" width="28" height="28" rx="6.125" fill="#F5F5F5" stroke="#222222" stroke-width="1.5"/>
+<ellipse cx="395.84375" cy="516.6875" rx="1.09375" ry="1.3125" fill="#222222" stroke="#222222" stroke-width="1"/>
+<ellipse cx="405.46875" cy="516.6875" rx="1.09375" ry="1.3125" fill="#222222" stroke="#222222" stroke-width="1"/>
+<polyline points="406.5625,523.46875 406.4628008791426,524.1904752384282 406.1667328239075,524.8902712206973 405.6832917123354,525.546875 405.0271666579683,526.1403360027597 404.21829368856794,526.6526222167132 403.28125,527.0681680844791 402.2445071905747,527.3743474551414 401.13956616593924,527.561857223457 400.0,527.625 398.86043383406076,527.561857223457 397.7554928094253,527.3743474551414 396.71875,527.0681680844791 395.78170631143206,526.6526222167132 394.9728333420317,526.1403360027597 394.3167082876646,525.546875 393.8332671760925,524.8902712206973 393.5371991208574,524.1904752384282 393.4375,523.46875" fill="none" stroke="#222222" stroke-width="0.875" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

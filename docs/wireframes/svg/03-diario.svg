@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="2185" viewBox="0 0 480 2185">
+<title>03 · Diário</title><desc>Tela do aplicativo · conteúdo completo e rolável</desc>
+<rect width="100%" height="100%" fill="white"/>
+<text x="24" y="28" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#222222" dominant-baseline="text-before-edge">03 · Diário</text>
+<text x="24" y="70" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#666666" dominant-baseline="text-before-edge">Tela do aplicativo · conteúdo completo e rolável</text>
+<rect x="24" y="118" width="432" height="2035" rx="0" fill="#FFFFFF" stroke="#222222" stroke-width="1.3"/>
+<rect x="44" y="138" width="392" height="226" rx="16" fill="white" stroke="#AAAAAA" stroke-width="1.2"/>
+<text x="62" y="156" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#222222" dominant-baseline="text-before-edge">Diário de hoje</text>
+<text x="62" y="183" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#222222" dominant-baseline="text-before-edge">Olá, Ana</text>
+<text x="62" y="228" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">Registre a situação, o pensamento automático e a</text>
+<text x="62" y="248" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">emoção enquanto os detalhes ainda estão frescos na</text>
+<text x="62" y="268" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">memória.</text>
+<rect x="62" y="298" width="356" height="48" rx="12" fill="#E5E5E5" stroke="#888888" stroke-width="1.2"/>
+<text x="164.5" y="312.0" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#222222" dominant-baseline="text-before-edge">Registrar pensamento</text>
+<rect x="44" y="380" width="392" height="145" rx="16" fill="white" stroke="#AAAAAA" stroke-width="1.2"/>
+<text x="62" y="398" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">Um momento para você</text>
+<text x="62" y="427" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#222222" dominant-baseline="text-before-edge">Você pode acolher seus pensamentos, um</text>
+<text x="62" y="451" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#222222" dominant-baseline="text-before-edge">passo de cada vez.</text>
+<polyline points="404,485 407,492 414,495 407,498 404,505 401,498 394,495 401,492 404,485" fill="none" stroke="#222222" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="44.0" y="541" width="190.0" height="98" rx="12" fill="white" stroke="#888888" stroke-width="1.2"/>
+<text x="56.0" y="555" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">Total de registros</text>
+<text x="56.0" y="597" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#222222" dominant-baseline="text-before-edge">21</text>
+<rect x="246.0" y="541" width="190.0" height="98" rx="12" fill="white" stroke="#888888" stroke-width="1.2"/>
+<text x="258.0" y="555" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">Último registro</text>
+<text x="258.0" y="597" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#222222" dominant-baseline="text-before-edge">08/10/2026</text>
+<rect x="44" y="655" width="392" height="172" rx="16" fill="white" stroke="#AAAAAA" stroke-width="1.2"/>
+<rect x="62" y="673" width="356" height="72" rx="8" fill="white" stroke="#999999" stroke-width="1.2"/>
+<text x="74" y="683" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#666666" dominant-baseline="text-before-edge">Buscar situação, pensamento ou emoção</text>
+<polyline points="74,711 339.6,711" fill="none" stroke="#DDDDDD" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="74,725 273.2,725" fill="none" stroke="#DDDDDD" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="62" y="761" width="356" height="48" rx="12" fill="white" stroke="#888888" stroke-width="1.2"/>
+<text x="169.5078125" y="775.0" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#222222" dominant-baseline="text-before-edge">Todas as emoções v</text>
+<text x="44" y="843" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#666666" dominant-baseline="text-before-edge">5 de 21 registros exibidos</text>
+<rect x="44" y="874" width="392" height="202" rx="16" fill="white" stroke="#AAAAAA" stroke-width="1.2"/>
+<text x="62" y="892" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#666666" dominant-baseline="text-before-edge">08/10/2026, 09:30 …</text>
+<rect x="74" y="950" width="72" height="72" rx="15.75" fill="#F5F5F5" stroke="#222222" stroke-width="1.5"/>
+<ellipse cx="99.3125" cy="982.625" rx="2.8125" ry="3.375" fill="#222222" stroke="#222222" stroke-width="1"/>
+<ellipse cx="124.0625" cy="982.625" rx="2.8125" ry="3.375" fill="#222222" stroke="#222222" stroke-width="1"/>
+<polyline points="90.875,1004.0 96.5,998.375 102.125,1004.0 107.75,998.375 113.375,1004.0 119.0,998.375 124.625,1004.0" fill="none" stroke="#222222" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="93.125,973.625 104.375,969.125" fill="none" stroke="#222222" stroke-width="1.6875" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="116.75,969.125 128.0,973.625" fill="none" stroke="#222222" stroke-width="1.6875" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="82.5" y="1031" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">Ansiedade</text>
+<text x="174" y="925" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#222222" dominant-baseline="text-before-edge">Situação</text>
+<text x="174" y="949" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">Apresentação na faculdade.</text>
+<text x="174" y="981" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#222222" dominant-baseline="text-before-edge">Pensamento automático</text>
+<text x="174" y="1005" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#666666" dominant-baseline="text-before-edge">Vou esquecer o que preparei.</text>
+<text x="174" y="1034" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#666666" dominant-baseline="text-before-edge">Intensidade: 8/10</text>
+<rect x="44" y="1092" width="392" height="202" rx="16" fill="white" stroke="#AAAAAA" stroke-width="1.2"/>
+<text x="62" y="1110" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#666666" dominant-baseline="text-before-edge">07/10/2026, 09:30 …</text>
+<rect x="74" y="1168" width="72" height="72" rx="15.75" fill="#F5F5F5" stroke="#222222" stroke-width="1.5"/>
+<ellipse cx="99.3125" cy="1200.625" rx="2.8125" ry="3.375" fill="#222222" stroke="#222222" stroke-width="1"/>
+<ellipse cx="124.0625" cy="1200.625" rx="2.8125" ry="3.375" fill="#222222" stroke="#222222" stroke-width="1"/>
+<ellipse cx="110.5625" cy="1222.5625" rx="6.1875" ry="7.3125" fill="white" stroke="#222222" stroke-width="1.5"/>
+<polyline points="93.125,1191.625 104.375,1187.125" fill="none" stroke="#222222" stroke-width="1.6875" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="116.75,1187.125 128.0,1191.625" fill="none" stroke="#222222" stroke-width="1.6875" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="96.5" y="1249" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">Medo</text>
+<text x="174" y="1143" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#222222" dominant-baseline="text-before-edge">Situação</text>
+<text x="174" y="1167" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">Uma tarefa nova no trabalho.</text>
+<text x="174" y="1199" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#222222" dominant-baseline="text-before-edge">Pensamento automático</text>
+<text x="174" y="1223" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#666666" dominant-baseline="text-before-edge">Talvez eu não consiga lidar com isso.</text>
+<text x="174" y="1252" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#666666" dominant-baseline="text-before-edge">Intensidade: 7/10</text>
+<rect x="44" y="1310" width="392" height="202" rx="16" fill="white" stroke="#AAAAAA" stroke-width="1.2"/>
+<text x="62" y="1328" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#666666" dominant-baseline="text-before-edge">06/10/2026, 09:30 …</text>
+<rect x="74" y="1386" width="72" height="72" rx="15.75" fill="#F5F5F5" stroke="#222222" stroke-width="1.5"/>
+<ellipse cx="99.3125" cy="1418.625" rx="2.8125" ry="3.375" fill="#222222" stroke="#222222" stroke-width="1"/>
+<ellipse cx="124.0625" cy="1418.625" rx="2.8125" ry="3.375" fill="#222222" stroke="#222222" stroke-width="1"/>
+<polyline points="126.875,1436.0625 126.61863083208101,1437.9183648988153 125.8573129757622,1439.717840281793 124.61417868886241,1441.40625 122.92699997763276,1442.932292578525 120.84704091346035,1444.249599985834 118.4375,1445.318146502946 115.77158991862066,1446.1054648846493 112.93031299812945,1446.587632860318 110.0,1446.75 107.06968700187055,1446.587632860318 104.22841008137934,1446.1054648846493 101.5625,1445.318146502946 99.15295908653965,1444.249599985834 97.07300002236725,1442.932292578525 95.38582131113759,1441.40625 94.1426870242378,1439.717840281793 93.38136916791899,1437.9183648988153 93.125,1436.0625" fill="none" stroke="#222222" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="92.5" y="1467" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">Alegria</text>
+<text x="174" y="1361" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#222222" dominant-baseline="text-before-edge">Situação</text>
+<text x="174" y="1385" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">Uma conversa com um amigo.</text>
+<text x="174" y="1417" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#222222" dominant-baseline="text-before-edge">Pensamento automático</text>
+<text x="174" y="1441" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#666666" dominant-baseline="text-before-edge">Talvez eu não consiga lidar com isso.</text>
+<text x="174" y="1470" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#666666" dominant-baseline="text-before-edge">Intensidade: 6/10</text>
+<rect x="44" y="1528" width="392" height="202" rx="16" fill="white" stroke="#AAAAAA" stroke-width="1.2"/>
+<text x="62" y="1546" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#666666" dominant-baseline="text-before-edge">05/10/2026, 09:30 …</text>
+<rect x="74" y="1604" width="72" height="72" rx="15.75" fill="#F5F5F5" stroke="#222222" stroke-width="1.5"/>
+<ellipse cx="99.3125" cy="1636.625" rx="2.8125" ry="3.375" fill="#222222" stroke="#222222" stroke-width="1"/>
+<ellipse cx="124.0625" cy="1636.625" rx="2.8125" ry="3.375" fill="#222222" stroke="#222222" stroke-width="1"/>
+<polyline points="94.25,1657.4375 94.48927789005772,1655.9723435009353 95.19984122262194,1654.5517050406897 96.36009989039509,1653.21875 97.9348000208761,1652.01397954327 99.876095147437,1650.9740000111835 102.125,1650.1304106555688 104.61318274262072,1649.5088435121188 107.26504120174585,1649.1281845839594 110.0,1649.0 112.73495879825415,1649.1281845839594 115.38681725737928,1649.5088435121188 117.875,1650.1304106555688 120.12390485256299,1650.9740000111835 122.0651999791239,1652.01397954327 123.63990010960491,1653.21875 124.80015877737806,1654.5517050406897 125.51072210994228,1655.9723435009353 125.75,1657.4375" fill="none" stroke="#222222" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="84.0" y="1685" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">Desânimo</text>
+<text x="174" y="1579" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#222222" dominant-baseline="text-before-edge">Situação</text>
+<text x="174" y="1603" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">Organização da agenda.</text>
+<text x="174" y="1635" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#222222" dominant-baseline="text-before-edge">Pensamento automático</text>
+<text x="174" y="1659" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#666666" dominant-baseline="text-before-edge">Talvez eu não consiga lidar com isso.</text>
+<text x="174" y="1688" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#666666" dominant-baseline="text-before-edge">Intensidade: 5/10</text>
+<rect x="44" y="1746" width="392" height="202" rx="16" fill="white" stroke="#AAAAAA" stroke-width="1.2"/>
+<text x="62" y="1764" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#666666" dominant-baseline="text-before-edge">04/10/2026, 09:30 …</text>
+<rect x="74" y="1822" width="72" height="72" rx="15.75" fill="#F5F5F5" stroke="#222222" stroke-width="1.5"/>
+<ellipse cx="99.3125" cy="1854.625" rx="2.8125" ry="3.375" fill="#222222" stroke="#222222" stroke-width="1"/>
+<ellipse cx="124.0625" cy="1854.625" rx="2.8125" ry="3.375" fill="#222222" stroke="#222222" stroke-width="1"/>
+<polyline points="94.25,1875.4375 94.48927789005772,1873.9723435009353 95.19984122262194,1872.5517050406897 96.36009989039509,1871.21875 97.9348000208761,1870.01397954327 99.876095147437,1868.9740000111835 102.125,1868.1304106555688 104.61318274262072,1867.5088435121188 107.26504120174585,1867.1281845839594 110.0,1867.0 112.73495879825415,1867.1281845839594 115.38681725737928,1867.5088435121188 117.875,1868.1304106555688 120.12390485256299,1868.9740000111835 122.0651999791239,1870.01397954327 123.63990010960491,1871.21875 124.80015877737806,1872.5517050406897 125.51072210994228,1873.9723435009353 125.75,1875.4375" fill="none" stroke="#222222" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="93.125,1845.625 104.375,1841.125" fill="none" stroke="#222222" stroke-width="1.6875" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="116.75,1841.125 128.0,1845.625" fill="none" stroke="#222222" stroke-width="1.6875" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="90.5" y="1903" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">Tristeza</text>
+<text x="174" y="1797" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#222222" dominant-baseline="text-before-edge">Situação</text>
+<text x="174" y="1821" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">Uma mensagem sem resposta.</text>
+<text x="174" y="1853" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#222222" dominant-baseline="text-before-edge">Pensamento automático</text>
+<text x="174" y="1877" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#666666" dominant-baseline="text-before-edge">Talvez eu não consiga lidar com isso.</text>
+<text x="174" y="1906" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#666666" dominant-baseline="text-before-edge">Intensidade: 4/10</text>
+<text x="177.0" y="1964" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#666666" dominant-baseline="text-before-edge">16 registros restantes</text>
+<rect x="44" y="1993" width="392" height="48" rx="12" fill="white" stroke="#888888" stroke-width="1.2"/>
+<text x="196.0" y="2007.0" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#222222" dominant-baseline="text-before-edge">Mostrar mais</text>
+<polyline points="24,2063 456,2063" fill="none" stroke="#888888" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="33" y="2071" width="94" height="59" rx="12" fill="#E5E5E5" stroke="#E5E5E5" stroke-width="1.2"/>
+<rect x="71" y="2081" width="18" height="17" rx="3" fill="white" stroke="#666666" stroke-width="1.2"/>
+<text x="63.0" y="2105" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#222222" dominant-baseline="text-before-edge">Diário</text>
+<rect x="177" y="2081" width="18" height="17" rx="3" fill="white" stroke="#666666" stroke-width="1.2"/>
+<text x="161.0" y="2105" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">Registrar</text>
+<rect x="283" y="2081" width="18" height="17" rx="3" fill="white" stroke="#666666" stroke-width="1.2"/>
+<text x="269.0" y="2105" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">Resumo</text>
+<rect x="389" y="2081" width="18" height="17" rx="3" fill="white" stroke="#666666" stroke-width="1.2"/>
+<text x="384.0" y="2105" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">Perfil</text>
+</svg>

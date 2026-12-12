@@ -1,0 +1,97 @@
+{
+  "atualizado_em": "2026-10-08",
+  "dados": "Fictícios",
+  "telas": [
+    {
+      "arquivo": "01-login",
+      "titulo": "01 · Login",
+      "nota": "Tela do aplicativo · conteúdo completo e rolável",
+      "largura_png": 960,
+      "altura_png": 1450
+    },
+    {
+      "arquivo": "02-cadastro",
+      "titulo": "02 · Criar conta",
+      "nota": "Tela do aplicativo · conteúdo completo e rolável",
+      "largura_png": 960,
+      "altura_png": 1770
+    },
+    {
+      "arquivo": "03-diario",
+      "titulo": "03 · Diário",
+      "nota": "Tela do aplicativo · conteúdo completo e rolável",
+      "largura_png": 960,
+      "altura_png": 4370
+    },
+    {
+      "arquivo": "04-novo-registro",
+      "titulo": "04 · Novo registro",
+      "nota": "Tela do aplicativo · conteúdo completo e rolável",
+      "largura_png": 960,
+      "altura_png": 3806
+    },
+    {
+      "arquivo": "05-editar-registro",
+      "titulo": "05 · Editar registro",
+      "nota": "Tela do aplicativo · conteúdo completo e rolável",
+      "largura_png": 960,
+      "altura_png": 3948
+    },
+    {
+      "arquivo": "06-detalhes",
+      "titulo": "06 · Detalhes do registro",
+      "nota": "Diálogo do aplicativo · tela de origem ao fundo",
+      "largura_png": 960,
+      "altura_png": 2166
+    },
+    {
+      "arquivo": "07-resumo",
+      "titulo": "07 · Resumo",
+      "nota": "Tela do aplicativo · conteúdo completo e rolável",
+      "largura_png": 960,
+      "altura_png": 2518
+    },
+    {
+      "arquivo": "08-perfil",
+      "titulo": "08 · Perfil",
+      "nota": "Tela do aplicativo · conteúdo completo e rolável",
+      "largura_png": 960,
+      "altura_png": 1798
+    },
+    {
+      "arquivo": "09-exclusao",
+      "titulo": "09 · Confirmar exclusão",
+      "nota": "Diálogo do aplicativo · tela de origem ao fundo",
+      "largura_png": 960,
+      "altura_png": 1440
+    },
+    {
+      "arquivo": "10-pdf-pronto",
+      "titulo": "10 · PDF pronto",
+      "nota": "Diálogo do aplicativo · tela de origem ao fundo",
+      "largura_png": 960,
+      "altura_png": 1476
+    },
+    {
+      "arquivo": "11-compartilhar-pdf",
+      "titulo": "11 · Compartilhar PDF",
+      "nota": "Tela do Android · aplicativos e disposição ilustrativos",
+      "largura_png": 960,
+      "altura_png": 1440
+    },
+    {
+      "arquivo": "12-salvar-pdf",
+      "titulo": "12 · Salvar PDF",
+      "nota": "Seletor de arquivos do Android · aparência ilustrativa",
+      "largura_png": 960,
+      "altura_png": 1440
+    },
+    {
+      "arquivo": "13-notificacoes",
+      "titulo": "13 · Notificações",
+      "nota": "Área de notificações do Android · exemplos fictícios",
+      "largura_png": 960,
+      "altura_png": 1440
+    }
+  ]
+}

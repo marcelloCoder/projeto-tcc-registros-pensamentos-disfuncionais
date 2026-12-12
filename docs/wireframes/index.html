@@ -1,16 +1,60 @@
 <!doctype html>
-<html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Wireframes — Mind Check</title>
-<style>body{margin:40px auto;max-width:1400px;padding:0 24px;font:16px system-ui;color:#222;background:#f5f5f5}h1{margin-bottom:8px}p{line-height:1.6}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:24px}figure{margin:0;padding:16px;background:white;border:1px solid #ccc;border-radius:8px}img{width:100%;height:500px;object-fit:contain;object-position:top}figcaption{margin-top:12px;font-weight:600}a{color:#333}small{display:block;margin-top:6px;color:#555}</style>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wireframes atuais · Mind Check</title>
+<style>
+*{box-sizing:border-box}body{margin:0;padding:32px 24px;font:16px/1.6 system-ui,sans-serif;color:#222;background:#f3f4f5}
+main{max-width:1400px;margin:auto}h1{margin:0 0 8px;line-height:1.25}h2{margin:36px 0 16px}p{max-width:950px}
+a{color:#244663;text-underline-offset:3px}a:focus-visible{outline:3px solid #244663;outline-offset:4px}
+.meta,small{color:#555}.links{display:flex;flex-wrap:wrap;gap:12px 24px;margin:20px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
+figure{margin:0;padding:16px;background:white;border:1px solid #ccc;border-radius:12px}
+figure img{display:block;width:100%;height:480px;object-fit:contain;object-position:top;background:#fafafa}
+figcaption{margin-top:12px}figcaption strong,figcaption small{display:block}figcaption small{margin:6px 0 10px;line-height:1.45}
+details{margin:24px 0}summary{cursor:pointer;font-weight:600}footer{margin-top:32px;padding-top:12px;border-top:1px solid #ccc}
+@media(max-width:380px){body{padding:24px 12px}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body><main>
 <h1>Mind Check · Wireframes de baixa fidelidade</h1>
-<p>Nove imagens ilustrativas baseadas nas telas e nos diálogos do projeto. Dados fictícios. Clique para abrir cada PNG em tamanho original. Os formulários mostram todo o conteúdo rolável.</p>
-<div class="grid"><figure><a href="01-login.png"><img src="01-login.png" alt="Wireframe: Login"></a><figcaption>1. Login</figcaption></figure>
-<figure><a href="02-cadastro.png"><img src="02-cadastro.png" alt="Wireframe: Criar conta"></a><figcaption>2. Criar conta</figcaption></figure>
-<figure><a href="03-diario.png"><img src="03-diario.png" alt="Wireframe: Diário"></a><figcaption>3. Diário</figcaption></figure>
-<figure><a href="04-novo-registro.png"><img src="04-novo-registro.png" alt="Wireframe: Novo registro"></a><figcaption>4. Novo registro</figcaption></figure>
-<figure><a href="05-editar-registro.png"><img src="05-editar-registro.png" alt="Wireframe: Editar registro"></a><figcaption>5. Editar registro</figcaption></figure>
-<figure><a href="06-detalhes.png"><img src="06-detalhes.png" alt="Wireframe: Detalhes do registro"></a><figcaption>6. Detalhes do registro</figcaption></figure>
-<figure><a href="07-resumo.png"><img src="07-resumo.png" alt="Wireframe: Resumo"></a><figcaption>7. Resumo</figcaption></figure>
-<figure><a href="08-perfil.png"><img src="08-perfil.png" alt="Wireframe: Perfil"></a><figcaption>8. Perfil</figcaption></figure>
-<figure><a href="09-exclusao.png"><img src="09-exclusao.png" alt="Wireframe: Confirmar exclusão"></a><figcaption>9. Confirmar exclusão</figcaption></figure></div>
-<p>Geradas com a ferramenta integrada de geração de imagens. As instruções utilizadas estão em <a href="prompts.md">prompts.md</a> e <a href="correcoes.md">correcoes.md</a>.</p></html>
+<p class="meta">Atualização: 08/10/2026 · 13 desenhos · Dados fictícios</p>
+<p>Representações simples das telas, dos diálogos e dos fluxos atuais. Os desenhos mostram a organização dos elementos; formulários e diário apresentam todo o conteúdo rolável. Clique para abrir o PNG completo ou use o SVG para ampliar sem perder definição.</p>
+<nav class="links" aria-label="Arquivos dos wireframes">
+<a href="../wireframes-mind-check.zip" download>Baixar todos em ZIP</a>
+<a href="visao-geral.png">Ver painel com todos os desenhos</a>
+<a href="prompts.md">Consultar especificação</a>
+<a href="arquivo/versao-anterior-2026-10-08.zip" download>Versão anterior preservada</a>
+</nav>
+<details><summary>O que foi atualizado</summary>
+<ul>
+<li>Diário: frase com símbolo de IA, indicadores da mesma altura, emoji à esquerda dos cards e cinco registros iniciais com “Mostrar mais”.</li>
+<li>Novo registro e edição: perguntas do RPD, nove emojis uniformes, crença de 0 a 10 e intensidade de 0 a 10 abaixo dos emojis.</li>
+<li>Resumo: período, emoção frequente, registros por semana e botão vermelho de PDF de todos os registros. O botão “Ver registros do período” foi removido.</li>
+<li>Perfil: configurar notificações. Formulários usam voltar; a barra inferior aparece no diário, resumo e perfil.</li>
+<li>Novos desenhos: PDF pronto, compartilhamento, salvamento e notificações do sistema.</li>
+</ul>
+<p>A baixa fidelidade usa tons de cinza, com uma exceção para destacar o botão vermelho de PDF. O fundo real #EAF4FB, o gradiente verde da mensagem e os emojis coloridos foram simplificados.</p>
+</details>
+<h2>Telas e diálogos do aplicativo</h2>
+<div class="grid">
+<figure><a href="01-login.png"><img src="01-login.png" alt="Login: Entrar na conta local ou acessar o cadastro." loading="lazy"></a><figcaption><strong>01 · Login</strong><small>Entrar na conta local ou acessar o cadastro.</small><a href="svg/01-login.svg">Abrir SVG</a></figcaption></figure>
+<figure><a href="02-cadastro.png"><img src="02-cadastro.png" alt="Criar conta: Nome, e-mail, senha e confirmação." loading="lazy"></a><figcaption><strong>02 · Criar conta</strong><small>Nome, e-mail, senha e confirmação.</small><a href="svg/02-cadastro.svg">Abrir SVG</a></figcaption></figure>
+<figure><a href="03-diario.png"><img src="03-diario.png" alt="Diário: Mensagem com símbolo de IA, indicadores iguais, busca e cinco registros iniciais com Mostrar mais." loading="lazy"></a><figcaption><strong>03 · Diário</strong><small>Mensagem com símbolo de IA, indicadores iguais, busca e cinco registros iniciais com Mostrar mais.</small><a href="svg/03-diario.svg">Abrir SVG</a></figcaption></figure>
+<figure><a href="04-novo-registro.png"><img src="04-novo-registro.png" alt="Novo registro: Perguntas do RPD, nove emojis padronizados e duas escalas de 0 a 10." loading="lazy"></a><figcaption><strong>04 · Novo registro</strong><small>Perguntas do RPD, nove emojis padronizados e duas escalas de 0 a 10.</small><a href="svg/04-novo-registro.svg">Abrir SVG</a></figcaption></figure>
+<figure><a href="05-editar-registro.png"><img src="05-editar-registro.png" alt="Editar registro: Campos preenchidos, emoção selecionada e ações de salvar ou excluir." loading="lazy"></a><figcaption><strong>05 · Editar registro</strong><small>Campos preenchidos, emoção selecionada e ações de salvar ou excluir.</small><a href="svg/05-editar-registro.svg">Abrir SVG</a></figcaption></figure>
+<figure><a href="06-detalhes.png"><img src="06-detalhes.png" alt="Detalhes do registro: Consulta em diálogo sobre o diário, com editar, excluir e fechar." loading="lazy"></a><figcaption><strong>06 · Detalhes do registro</strong><small>Consulta em diálogo sobre o diário, com editar, excluir e fechar.</small><a href="svg/06-detalhes.svg">Abrir SVG</a></figcaption></figure>
+<figure><a href="07-resumo.png"><img src="07-resumo.png" alt="Resumo: Período, estatísticas e botão vermelho para exportar todos os registros da conta." loading="lazy"></a><figcaption><strong>07 · Resumo</strong><small>Período, estatísticas e botão vermelho para exportar todos os registros da conta.</small><a href="svg/07-resumo.svg">Abrir SVG</a></figcaption></figure>
+<figure><a href="08-perfil.png"><img src="08-perfil.png" alt="Perfil: Dados da conta e ações rápidas, incluindo configurar notificações." loading="lazy"></a><figcaption><strong>08 · Perfil</strong><small>Dados da conta e ações rápidas, incluindo configurar notificações.</small><a href="svg/08-perfil.svg">Abrir SVG</a></figcaption></figure>
+<figure><a href="09-exclusao.png"><img src="09-exclusao.png" alt="Confirmar exclusão: Confirmação antes de remover o registro do aparelho." loading="lazy"></a><figcaption><strong>09 · Confirmar exclusão</strong><small>Confirmação antes de remover o registro do aparelho.</small><a href="svg/09-exclusao.svg">Abrir SVG</a></figcaption></figure>
+<figure><a href="10-pdf-pronto.png"><img src="10-pdf-pronto.png" alt="PDF pronto: Relatório organizado por data, com opções de compartilhar ou salvar." loading="lazy"></a><figcaption><strong>10 · PDF pronto</strong><small>Relatório organizado por data, com opções de compartilhar ou salvar.</small><a href="svg/10-pdf-pronto.svg">Abrir SVG</a></figcaption></figure>
+</div>
+<h2>Fluxos do Android</h2>
+<p>A aparência destas interfaces depende da versão do Android e dos aplicativos instalados. São desenhos ilustrativos dos fluxos que o aplicativo já utiliza. Configurar notificações, no perfil, abre as configurações do sistema.</p>
+<div class="grid">
+<figure><a href="11-compartilhar-pdf.png"><img src="11-compartilhar-pdf.png" alt="Compartilhar PDF: Escolha de outro aplicativo. As opções dependem do aparelho." loading="lazy"></a><figcaption><strong>11 · Compartilhar PDF</strong><small>Escolha de outro aplicativo. As opções dependem do aparelho.</small><a href="svg/11-compartilhar-pdf.svg">Abrir SVG</a></figcaption></figure>
+<figure><a href="12-salvar-pdf.png"><img src="12-salvar-pdf.png" alt="Salvar PDF: Escolha da pasta e do nome do arquivo no seletor do sistema." loading="lazy"></a><figcaption><strong>12 · Salvar PDF</strong><small>Escolha da pasta e do nome do arquivo no seletor do sistema.</small><a href="svg/12-salvar-pdf.svg">Abrir SVG</a></figcaption></figure>
+<figure><a href="13-notificacoes.png"><img src="13-notificacoes.png" alt="Notificações: Mensagem diária às 9h e felicitação ao criar um registro, quando autorizadas." loading="lazy"></a><figcaption><strong>13 · Notificações</strong><small>Mensagem diária às 9h e felicitação ao criar um registro, quando autorizadas.</small><a href="svg/13-notificacoes.svg">Abrir SVG</a></figcaption></figure>
+</div>
+<footer><p>Desenhos produzidos com <a href="gerar_wireframes.py">gerador local</a>, textos dos recursos do projeto e exemplos fictícios. Consulte <a href="correcoes.md">as alterações desta versão</a> e <a href="manifesto.json">o manifesto dos arquivos</a>.</p></footer>
+</main></body></html>

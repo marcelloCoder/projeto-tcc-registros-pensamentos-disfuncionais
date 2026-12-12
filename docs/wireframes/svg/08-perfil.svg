@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="899" viewBox="0 0 480 899">
+<title>08 · Perfil</title><desc>Tela do aplicativo · conteúdo completo e rolável</desc>
+<rect width="100%" height="100%" fill="white"/>
+<text x="24" y="28" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#222222" dominant-baseline="text-before-edge">08 · Perfil</text>
+<text x="24" y="70" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#666666" dominant-baseline="text-before-edge">Tela do aplicativo · conteúdo completo e rolável</text>
+<rect x="24" y="118" width="432" height="749" rx="0" fill="#FFFFFF" stroke="#222222" stroke-width="1.3"/>
+<text x="44" y="138" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#222222" dominant-baseline="text-before-edge">Perfil</text>
+<text x="44" y="185" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">Gerencie sua conta e acesse as ações rápidas.</text>
+<rect x="44" y="215" width="392" height="250" rx="16" fill="white" stroke="#AAAAAA" stroke-width="1.2"/>
+<text x="62" y="233" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#222222" dominant-baseline="text-before-edge">Dados da conta</text>
+<text x="62" y="271" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#666666" dominant-baseline="text-before-edge">Nome</text>
+<text x="62" y="293" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#222222" dominant-baseline="text-before-edge">Ana Oliveira</text>
+<text x="62" y="333" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#666666" dominant-baseline="text-before-edge">E-mail</text>
+<text x="62" y="355" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#222222" dominant-baseline="text-before-edge">ana@example.com</text>
+<text x="62" y="395" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#666666" dominant-baseline="text-before-edge">Conta criada em</text>
+<text x="62" y="417" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#222222" dominant-baseline="text-before-edge">01/09/2026</text>
+<rect x="44" y="481" width="392" height="268" rx="16" fill="white" stroke="#AAAAAA" stroke-width="1.2"/>
+<text x="62" y="499" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#222222" dominant-baseline="text-before-edge">Ações rápidas</text>
+<rect x="62" y="537" width="356" height="48" rx="12" fill="white" stroke="#888888" stroke-width="1.2"/>
+<text x="202.0" y="551.0" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#222222" dominant-baseline="text-before-edge">Abrir diário</text>
+<rect x="62" y="595" width="356" height="48" rx="12" fill="#E5E5E5" stroke="#888888" stroke-width="1.2"/>
+<text x="176.0" y="609.0" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#222222" dominant-baseline="text-before-edge">Criar novo registro</text>
+<rect x="62" y="653" width="356" height="48" rx="12" fill="white" stroke="#888888" stroke-width="1.2"/>
+<text x="159.0" y="667.0" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#222222" dominant-baseline="text-before-edge">Configurar notificações</text>
+<text x="198.0" y="711" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">Sair da conta</text>
+<polyline points="24,777 456,777" fill="none" stroke="#888888" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="71" y="795" width="18" height="17" rx="3" fill="white" stroke="#666666" stroke-width="1.2"/>
+<text x="63.5" y="819" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">Diário</text>
+<rect x="177" y="795" width="18" height="17" rx="3" fill="white" stroke="#666666" stroke-width="1.2"/>
+<text x="161.0" y="819" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">Registrar</text>
+<rect x="283" y="795" width="18" height="17" rx="3" fill="white" stroke="#666666" stroke-width="1.2"/>
+<text x="269.0" y="819" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">Resumo</text>
+<rect x="351" y="785" width="94" height="59" rx="12" fill="#E5E5E5" stroke="#E5E5E5" stroke-width="1.2"/>
+<rect x="389" y="795" width="18" height="17" rx="3" fill="white" stroke="#666666" stroke-width="1.2"/>
+<text x="383.0" y="819" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#222222" dominant-baseline="text-before-edge">Perfil</text>
+</svg>

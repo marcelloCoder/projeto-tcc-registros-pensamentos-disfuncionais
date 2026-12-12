@@ -1,32 +1,22 @@
-# Ajustes finais
+# Atualização dos wireframes — 08/10/2026
 
-## 04-novo-registro
+As nove imagens anteriores foram substituídas por desenhos baseados nas telas atuais. Foram acrescentados quatro estados: PDF pronto, compartilhar PDF, salvar PDF e notificações. A versão anterior foi preservada em `arquivo/versao-anterior-2026-10-08.zip`; a referência `exemploCard.png` foi mantida.
 
-Edit this existing low-fidelity wireframe. Preserve all text, fields, both 0 to 10 scales, layout and grayscale style except the nine emoji choice grid. Correct ONLY the nine faces and their labels. There MUST be exactly one label per face, and exactly these positions:
-Top left: "Alegria".
-Top center: "Ansiedade".
-Top right: "Tristeza".
-Middle left: "Desânimo".
-Middle center: "Raiva".
-Middle right: "Medo".
-Bottom left: "Surpresa".
-Bottom center: "Vergonha".
-Bottom right: "Sono".
-Do NOT combine two labels. Do NOT use slash characters. Do NOT add "Outra", "Calma" or "Indiferença". Adjust the simple face expression to each label. Keep all choices unselected.
-Everything outside the emoji grid must stay unchanged, especially the intensity scale below it.
+## Alterações
 
-## 05-editar-registro
+- Login e cadastro seguem os textos atuais e não mostram controles de senha inexistentes.
+- Diário inclui card motivacional e símbolo de IA, indicadores com alturas iguais e cards com emoji maior à esquerda.
+- Diário mostra cinco registros fictícios, a contagem do total e Mostrar mais. Não acrescenta um filtro de datas que não está visível no fluxo atual.
+- Novo registro e edição apresentam perguntas do RPD, nove emojis uniformes com suas legendas e as duas escalas completas de 0 a 10.
+- Intensidade aparece abaixo dos emojis. Formulários mostram botão de voltar, sem barra inferior.
+- Detalhes e exclusão continuam como diálogos, com dados e ações atuais.
+- Resumo inclui o botão vermelho de PDF abaixo de Período e não contém Ver registros do período.
+- Estatísticas fictícias usam 21 registros, distribuídos em cinco semanas, com Ansiedade como emoção mais frequente.
+- Perfil inclui Configurar notificações e mantém dados da conta e ações rápidas.
+- PDF pronto apresenta compartilhar, fechar e salvar. Os seletores do Android são identificados como ilustrativos.
+- Notificações mostram mensagem diária às 9h e felicitação por novo registro, com nome fictício e rostos esquemáticos.
 
-Edit this existing low-fidelity wireframe. Preserve all text, fields, both 0 to 10 scales, layout and grayscale style except the nine emoji choice grid. Correct ONLY the nine faces and their labels. There MUST be exactly one label per face, and exactly these positions:
-Top left: "Alegria".
-Top center: "Ansiedade".
-Top right: "Tristeza".
-Middle left: "Desânimo".
-Middle center: "Raiva".
-Middle right: "Medo".
-Bottom left: "Surpresa".
-Bottom center: "Vergonha".
-Bottom right: "Sono".
-Do NOT combine two labels. Do NOT use slash characters. Do NOT add "Outra", "Calma" or "Indiferença". Adjust the simple face expression to each label. Keep Ansiedade selected and belief 7 and intensity 8 selected.
-Everything outside the emoji grid must stay unchanged, especially the intensity scale below it.
+## Entrega e revisão
+
+Cada desenho tem PNG e SVG. A galeria foi atualizada para os 13 arquivos, com painel geral, especificação e ZIP. Os textos são validados pelo gerador para evitar cortes e sobreposições, e as imagens foram revisadas visualmente. Os wireframes apresentam a organização da interface, sem reproduzir todos os detalhes gráficos da aplicação.
 

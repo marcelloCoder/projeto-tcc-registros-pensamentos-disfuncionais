@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="1974" viewBox="0 0 480 1974">
+<title>05 · Editar registro</title><desc>Tela do aplicativo · conteúdo completo e rolável</desc>
+<rect width="100%" height="100%" fill="white"/>
+<text x="24" y="28" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#222222" dominant-baseline="text-before-edge">05 · Editar registro</text>
+<text x="24" y="70" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#666666" dominant-baseline="text-before-edge">Tela do aplicativo · conteúdo completo e rolável</text>
+<rect x="24" y="118" width="432" height="1824" rx="0" fill="#FFFFFF" stroke="#222222" stroke-width="1.3"/>
+<text x="44" y="138" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#222222" dominant-baseline="text-before-edge">‹ Editar pensamento</text>
+<text x="44" y="182" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">Atualize os detalhes do seu registro.</text>
+<rect x="44" y="212" width="392" height="1706" rx="16" fill="white" stroke="#AAAAAA" stroke-width="1.2"/>
+<text x="62" y="230" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#222222" dominant-baseline="text-before-edge">Data e hora</text>
+<rect x="62.0" y="259" width="172.0" height="48" rx="12" fill="white" stroke="#888888" stroke-width="1.2"/>
+<text x="112.0" y="273" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#222222" dominant-baseline="text-before-edge">08/10/2026</text>
+<rect x="246.0" y="259" width="172.0" height="48" rx="12" fill="white" stroke="#888888" stroke-width="1.2"/>
+<text x="313.5" y="273" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#222222" dominant-baseline="text-before-edge">09:30</text>
+<text x="62" y="321" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#222222" dominant-baseline="text-before-edge">Situação</text>
+<text x="62" y="359" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">Quais eventos reais ou recordações levaram à</text>
+<text x="62" y="380" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">emoção desagradável?</text>
+<rect x="62" y="411" width="356" height="95" rx="8" fill="white" stroke="#999999" stroke-width="1.2"/>
+<text x="74" y="421" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#666666" dominant-baseline="text-before-edge">Eventos ou recordações</text>
+<text x="74" y="444" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">Apresentação na faculdade.</text>
+<text x="62" y="522" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">Qual sensação aflitiva você teve?</text>
+<rect x="62" y="553" width="356" height="95" rx="8" fill="white" stroke="#999999" stroke-width="1.2"/>
+<text x="74" y="563" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#666666" dominant-baseline="text-before-edge">Sensação aflitiva (opcional)</text>
+<text x="74" y="586" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">Aperto no peito.</text>
+<text x="62" y="664" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#222222" dominant-baseline="text-before-edge">Pensamento automático</text>
+<text x="62" y="702" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">Que pensamento e/ou imagem passou pela sua</text>
+<text x="62" y="723" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">cabeça?</text>
+<rect x="62" y="754" width="356" height="106" rx="8" fill="white" stroke="#999999" stroke-width="1.2"/>
+<text x="74" y="764" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#666666" dominant-baseline="text-before-edge">Pensamento automático</text>
+<text x="74" y="787" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">Vou esquecer o que preparei.</text>
+<text x="62" y="876" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">Quanto você acreditou em cada pensamento?</text>
+<text x="62" y="905" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#666666" dominant-baseline="text-before-edge">0 = não acreditei · 10 = acreditei completamente</text>
+<rect x="62" y="932" width="48" height="46" rx="10" fill="white" stroke="#999999" stroke-width="1"/>
+<text x="81.5" y="944" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">0</text>
+<rect x="122" y="932" width="48" height="46" rx="10" fill="white" stroke="#999999" stroke-width="1"/>
+<text x="141.5" y="944" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">1</text>
+<rect x="182" y="932" width="48" height="46" rx="10" fill="white" stroke="#999999" stroke-width="1"/>
+<text x="201.5" y="944" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">2</text>
+<rect x="242" y="932" width="48" height="46" rx="10" fill="white" stroke="#999999" stroke-width="1"/>
+<text x="261.5" y="944" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">3</text>
+<rect x="302" y="932" width="48" height="46" rx="10" fill="white" stroke="#999999" stroke-width="1"/>
+<text x="321.5" y="944" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">4</text>
+<rect x="62" y="986" width="48" height="46" rx="10" fill="white" stroke="#999999" stroke-width="1"/>
+<text x="81.5" y="998" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">5</text>
+<rect x="122" y="986" width="48" height="46" rx="10" fill="white" stroke="#999999" stroke-width="1"/>
+<text x="141.5" y="998" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">6</text>
+<rect x="182" y="986" width="48" height="46" rx="10" fill="#D8D8D8" stroke="#222222" stroke-width="2"/>
+<text x="201.5" y="998" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#222222" dominant-baseline="text-before-edge">7</text>
+<rect x="242" y="986" width="48" height="46" rx="10" fill="white" stroke="#999999" stroke-width="1"/>
+<text x="261.5" y="998" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">8</text>
+<rect x="302" y="986" width="48" height="46" rx="10" fill="white" stroke="#999999" stroke-width="1"/>
+<text x="321.5" y="998" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">9</text>
+<rect x="62" y="1040" width="48" height="46" rx="10" fill="white" stroke="#999999" stroke-width="1"/>
+<text x="77.0" y="1052" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">10</text>
+<text x="62" y="1104" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#222222" dominant-baseline="text-before-edge">Como você se sentiu?</text>
+<text x="62" y="1142" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#666666" dominant-baseline="text-before-edge">Selecione um emoji. A legenda será salva como sua emoção.</text>
+<rect x="62.0" y="1171" width="114.66666666666667" height="112" rx="10" fill="white" stroke="#AAAAAA" stroke-width="1"/>
+<rect x="87.33333333333334" y="1179" width="64" height="64" rx="14.0" fill="#F5F5F5" stroke="#222222" stroke-width="1.5"/>
+<ellipse cx="109.83333333333334" cy="1208.0" rx="2.5" ry="3.0" fill="#222222" stroke="#222222" stroke-width="1"/>
+<ellipse cx="131.83333333333334" cy="1208.0" rx="2.5" ry="3.0" fill="#222222" stroke="#222222" stroke-width="1"/>
+<polyline points="134.33333333333334,1223.5 134.10544962851645,1225.1496576878358 133.42872264512198,1226.7491913615938 132.32371439009992,1228.25 130.823999980118,1229.606482292022 128.97514747863144,1230.7774222096302 126.83333333333334,1231.7272413359522 124.46363548321838,1232.4270798974662 121.93805599833729,1232.855673653616 119.33333333333334,1233.0 116.7286106683294,1232.855673653616 114.2030311834483,1232.4270798974662 111.83333333333334,1231.7272413359522 109.69151918803524,1230.7774222096302 107.84266668654868,1229.606482292022 106.34295227656676,1228.25 105.23794402154472,1226.7491913615938 104.56121703815022,1225.1496576878358 104.33333333333334,1223.5" fill="none" stroke="#222222" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="99.33333333333334" y="1252" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">Alegria</text>
+<rect x="182.66666666666669" y="1171" width="114.66666666666667" height="112" rx="10" fill="#E5E5E5" stroke="#222222" stroke-width="2"/>
+<rect x="208.00000000000003" y="1179" width="64" height="64" rx="14.0" fill="#F5F5F5" stroke="#222222" stroke-width="1.5"/>
+<ellipse cx="230.50000000000003" cy="1208.0" rx="2.5" ry="3.0" fill="#222222" stroke="#222222" stroke-width="1"/>
+<ellipse cx="252.50000000000003" cy="1208.0" rx="2.5" ry="3.0" fill="#222222" stroke="#222222" stroke-width="1"/>
+<polyline points="223.00000000000003,1227.0 228.00000000000003,1222.0 233.00000000000003,1227.0 238.00000000000003,1222.0 243.00000000000003,1227.0 248.00000000000003,1222.0 253.00000000000003,1227.0" fill="none" stroke="#222222" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="225.00000000000003,1200.0 235.00000000000003,1196.0" fill="none" stroke="#222222" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="246.00000000000003,1196.0 256.0,1200.0" fill="none" stroke="#222222" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="209.50000000000003" y="1252" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">Ansiedade</text>
+<rect x="303.33333333333337" y="1171" width="114.66666666666667" height="112" rx="10" fill="white" stroke="#AAAAAA" stroke-width="1"/>
+<rect x="328.6666666666667" y="1179" width="64" height="64" rx="14.0" fill="#F5F5F5" stroke="#222222" stroke-width="1.5"/>
+<ellipse cx="351.1666666666667" cy="1208.0" rx="2.5" ry="3.0" fill="#222222" stroke="#222222" stroke-width="1"/>
+<ellipse cx="373.1666666666667" cy="1208.0" rx="2.5" ry="3.0" fill="#222222" stroke="#222222" stroke-width="1"/>
+<polyline points="346.6666666666667,1226.5 346.87935812449575,1225.197638667498 347.51096997566395,1223.9348489250574 348.5423110136845,1222.75 349.94204446300097,1221.679092927351 351.6676401310551,1220.7546666766077 353.6666666666667,1220.0048094716167 355.8783846601073,1219.4523053441058 358.2355921793297,1219.1139418524085 360.6666666666667,1219.0 363.0977411540037,1219.1139418524085 365.45494867322606,1219.4523053441058 367.6666666666667,1220.0048094716167 369.66569320227825,1220.7546666766077 371.39128887033235,1221.679092927351 372.79102231964885,1222.75 373.8223633576694,1223.9348489250574 374.4539752088376,1225.197638667498 374.6666666666667,1226.5" fill="none" stroke="#222222" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="345.6666666666667,1200.0 355.6666666666667,1196.0" fill="none" stroke="#222222" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="366.6666666666667,1196.0 376.6666666666667,1200.0" fill="none" stroke="#222222" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="337.1666666666667" y="1252" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">Tristeza</text>
+<rect x="62.0" y="1289" width="114.66666666666667" height="112" rx="10" fill="white" stroke="#AAAAAA" stroke-width="1"/>
+<rect x="87.33333333333334" y="1297" width="64" height="64" rx="14.0" fill="#F5F5F5" stroke="#222222" stroke-width="1.5"/>
+<ellipse cx="109.83333333333334" cy="1326.0" rx="2.5" ry="3.0" fill="#222222" stroke="#222222" stroke-width="1"/>
+<ellipse cx="131.83333333333334" cy="1326.0" rx="2.5" ry="3.0" fill="#222222" stroke="#222222" stroke-width="1"/>
+<polyline points="105.33333333333334,1344.5 105.54602479116244,1343.197638667498 106.17763664233063,1341.9348489250574 107.20897768035121,1340.75 108.60871112966765,1339.679092927351 110.3343067977218,1338.7546666766077 112.33333333333334,1338.0048094716167 114.54505132677399,1337.4523053441058 116.90225884599631,1337.1139418524085 119.33333333333334,1337.0 121.76440782067036,1337.1139418524085 124.12161533989271,1337.4523053441058 126.33333333333334,1338.0048094716167 128.33235986894488,1338.7546666766077 130.05795553699903,1339.679092927351 131.45768898631547,1340.75 132.48903002433605,1341.9348489250574 133.12064187550425,1343.197638667498 133.33333333333334,1344.5" fill="none" stroke="#222222" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="90.33333333333334" y="1370" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">Desânimo</text>
+<rect x="182.66666666666669" y="1289" width="114.66666666666667" height="112" rx="10" fill="white" stroke="#AAAAAA" stroke-width="1"/>
+<rect x="208.00000000000003" y="1297" width="64" height="64" rx="14.0" fill="#F5F5F5" stroke="#222222" stroke-width="1.5"/>
+<ellipse cx="230.50000000000003" cy="1326.0" rx="2.5" ry="3.0" fill="#222222" stroke="#222222" stroke-width="1"/>
+<ellipse cx="252.50000000000003" cy="1326.0" rx="2.5" ry="3.0" fill="#222222" stroke="#222222" stroke-width="1"/>
+<polyline points="226.00000000000003,1344.5 226.21269145782912,1343.197638667498 226.84430330899733,1341.9348489250574 227.8756443470179,1340.75 229.27537779633434,1339.679092927351 231.00097346438847,1338.7546666766077 233.00000000000003,1338.0048094716167 235.21171799344066,1337.4523053441058 237.56892551266301,1337.1139418524085 240.00000000000003,1337.0 242.43107448733704,1337.1139418524085 244.7882820065594,1337.4523053441058 247.00000000000003,1338.0048094716167 248.99902653561156,1338.7546666766077 250.72462220366572,1339.679092927351 252.12435565298216,1340.75 253.15569669100273,1341.9348489250574 253.78730854217093,1343.197638667498 254.00000000000003,1344.5" fill="none" stroke="#222222" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="224.00000000000003,1314.0 237.00000000000003,1319.0" fill="none" stroke="#222222" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="245.00000000000003,1319.0 257.0,1314.0" fill="none" stroke="#222222" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="223.50000000000003" y="1370" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">Raiva</text>
+<rect x="303.33333333333337" y="1289" width="114.66666666666667" height="112" rx="10" fill="white" stroke="#AAAAAA" stroke-width="1"/>
+<rect x="328.6666666666667" y="1297" width="64" height="64" rx="14.0" fill="#F5F5F5" stroke="#222222" stroke-width="1.5"/>
+<ellipse cx="351.1666666666667" cy="1326.0" rx="2.5" ry="3.0" fill="#222222" stroke="#222222" stroke-width="1"/>
+<ellipse cx="373.1666666666667" cy="1326.0" rx="2.5" ry="3.0" fill="#222222" stroke="#222222" stroke-width="1"/>
+<ellipse cx="361.1666666666667" cy="1345.5" rx="5.5" ry="6.5" fill="white" stroke="#222222" stroke-width="1.5"/>
+<polyline points="345.6666666666667,1318.0 355.6666666666667,1314.0" fill="none" stroke="#222222" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="366.6666666666667,1314.0 376.6666666666667,1318.0" fill="none" stroke="#222222" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="344.6666666666667" y="1370" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">Medo</text>
+<rect x="62.0" y="1407" width="114.66666666666667" height="112" rx="10" fill="white" stroke="#AAAAAA" stroke-width="1"/>
+<rect x="87.33333333333334" y="1415" width="64" height="64" rx="14.0" fill="#F5F5F5" stroke="#222222" stroke-width="1.5"/>
+<ellipse cx="109.83333333333334" cy="1444.0" rx="2.5" ry="3.0" fill="#222222" stroke="#222222" stroke-width="1"/>
+<ellipse cx="131.83333333333334" cy="1444.0" rx="2.5" ry="3.0" fill="#222222" stroke="#222222" stroke-width="1"/>
+<ellipse cx="119.83333333333334" cy="1463.5" rx="5.5" ry="6.5" fill="white" stroke="#222222" stroke-width="1.5"/>
+<text x="93.33333333333334" y="1488" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">Surpresa</text>
+<rect x="182.66666666666669" y="1407" width="114.66666666666667" height="112" rx="10" fill="white" stroke="#AAAAAA" stroke-width="1"/>
+<rect x="208.00000000000003" y="1415" width="64" height="64" rx="14.0" fill="#F5F5F5" stroke="#222222" stroke-width="1.5"/>
+<ellipse cx="230.50000000000003" cy="1444.0" rx="2.5" ry="3.0" fill="#222222" stroke="#222222" stroke-width="1"/>
+<ellipse cx="252.50000000000003" cy="1444.0" rx="2.5" ry="3.0" fill="#222222" stroke="#222222" stroke-width="1"/>
+<polyline points="233.00000000000003,1463.0 247.00000000000003,1463.0" fill="none" stroke="#222222" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="220.00000000000003,1450.0 218.00000000000003,1456.0" fill="none" stroke="#222222" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="225.00000000000003,1450.0 223.00000000000003,1456.0" fill="none" stroke="#222222" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="253.00000000000003,1450.0 251.00000000000003,1456.0" fill="none" stroke="#222222" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="258.0,1450.0 256.0,1456.0" fill="none" stroke="#222222" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="212.50000000000003" y="1488" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">Vergonha</text>
+<rect x="303.33333333333337" y="1407" width="114.66666666666667" height="112" rx="10" fill="white" stroke="#AAAAAA" stroke-width="1"/>
+<rect x="328.6666666666667" y="1415" width="64" height="64" rx="14.0" fill="#F5F5F5" stroke="#222222" stroke-width="1.5"/>
+<polyline points="356.6666666666667,1443.5 356.5755131847399,1444.1077686218343 356.3048223913821,1444.69707050164 355.8628190893733,1445.25 355.2629333253806,1445.749756633903 354.5233923247859,1446.1811555509164 353.6666666666667,1446.5310889132456 352.7187875266207,1446.7889241727507 351.7085557326683,1446.9468271355427 350.6666666666667,1447.0 349.6247776006651,1446.9468271355427 348.61454580671267,1446.7889241727507 347.6666666666667,1446.5310889132456 346.80994100854747,1446.1811555509164 346.0704000079528,1445.749756633903 345.47051424396005,1445.25 345.02851094195125,1444.69707050164 344.75782014859345,1444.1077686218343 344.6666666666667,1443.5" fill="none" stroke="#222222" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="378.6666666666667,1443.5 378.5755131847399,1444.1077686218343 378.3048223913821,1444.69707050164 377.8628190893733,1445.25 377.2629333253806,1445.749756633903 376.5233923247859,1446.1811555509164 375.6666666666667,1446.5310889132456 374.7187875266207,1446.7889241727507 373.7085557326683,1446.9468271355427 372.6666666666667,1447.0 371.6247776006651,1446.9468271355427 370.61454580671267,1446.7889241727507 369.6666666666667,1446.5310889132456 368.80994100854747,1446.1811555509164 368.0704000079528,1445.749756633903 367.47051424396005,1445.25 367.02851094195125,1444.69707050164 366.75782014859345,1444.1077686218343 366.6666666666667,1443.5" fill="none" stroke="#222222" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="370.6666666666667" y="1420.0" font-family="Arial, sans-serif" font-size="9.0" font-weight="700" fill="#222222" dominant-baseline="text-before-edge">zz</text>
+<ellipse cx="361.1666666666667" cy="1463.5" rx="5.5" ry="6.5" fill="white" stroke="#222222" stroke-width="1.5"/>
+<text x="345.6666666666667" y="1488" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">Sono</text>
+<text x="62" y="1533" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">Emoção selecionada: Ansiedade</text>
+<text x="62" y="1566" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">Quão intensa foi a emoção?</text>
+<text x="62" y="1595" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#666666" dominant-baseline="text-before-edge">0 = nada intensa · 10 = extremamente intensa</text>
+<rect x="62" y="1622" width="48" height="46" rx="10" fill="white" stroke="#999999" stroke-width="1"/>
+<text x="81.5" y="1634" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">0</text>
+<rect x="122" y="1622" width="48" height="46" rx="10" fill="white" stroke="#999999" stroke-width="1"/>
+<text x="141.5" y="1634" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">1</text>
+<rect x="182" y="1622" width="48" height="46" rx="10" fill="white" stroke="#999999" stroke-width="1"/>
+<text x="201.5" y="1634" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">2</text>
+<rect x="242" y="1622" width="48" height="46" rx="10" fill="white" stroke="#999999" stroke-width="1"/>
+<text x="261.5" y="1634" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">3</text>
+<rect x="302" y="1622" width="48" height="46" rx="10" fill="white" stroke="#999999" stroke-width="1"/>
+<text x="321.5" y="1634" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">4</text>
+<rect x="62" y="1676" width="48" height="46" rx="10" fill="white" stroke="#999999" stroke-width="1"/>
+<text x="81.5" y="1688" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">5</text>
+<rect x="122" y="1676" width="48" height="46" rx="10" fill="white" stroke="#999999" stroke-width="1"/>
+<text x="141.5" y="1688" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">6</text>
+<rect x="182" y="1676" width="48" height="46" rx="10" fill="white" stroke="#999999" stroke-width="1"/>
+<text x="201.5" y="1688" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">7</text>
+<rect x="242" y="1676" width="48" height="46" rx="10" fill="#D8D8D8" stroke="#222222" stroke-width="2"/>
+<text x="261.5" y="1688" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#222222" dominant-baseline="text-before-edge">8</text>
+<rect x="302" y="1676" width="48" height="46" rx="10" fill="white" stroke="#999999" stroke-width="1"/>
+<text x="321.5" y="1688" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">9</text>
+<rect x="62" y="1730" width="48" height="46" rx="10" fill="white" stroke="#999999" stroke-width="1"/>
+<text x="77.0" y="1742" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#222222" dominant-baseline="text-before-edge">10</text>
+<rect x="62" y="1794" width="356" height="48" rx="12" fill="#E5E5E5" stroke="#888888" stroke-width="1.2"/>
+<text x="190.5" y="1808.0" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#222222" dominant-baseline="text-before-edge">Salvar registro</text>
+<rect x="62" y="1852" width="356" height="48" rx="12" fill="white" stroke="#888888" stroke-width="1.2"/>
+<text x="188.0" y="1866.0" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#222222" dominant-baseline="text-before-edge">Excluir registro</text>
+</svg>
